@@ -130,7 +130,7 @@
       <div>
         <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Verified Opportunities</span>
         <h2 class="text-2xl font-black text-slate-900">Featured Active Openings</h2>
-        <p class="text-xs text-slate-500 mt-1">Expired deadlines are automatically removed. Click <strong>"View Details & How to Apply"</strong> on any active role.</p>
+        <p class="text-xs text-slate-500 mt-1">Expired deadlines are automatically removed. Click <strong>"View Details & How to Apply"</strong> or share jobs on WhatsApp.</p>
       </div>
       <div class="flex items-center gap-3">
         <span class="text-xs text-slate-500" id="jobCountDisplay">Loading active vacancies...</span>
@@ -729,7 +729,7 @@
     }
 
     /* =====================================================================
-       63 VERIFIED OPPORTUNITIES (AUTO-HIDES EXPIRED DEADLINES)
+       63 VERIFIED OPPORTUNITIES (AUTO-HIDES EXPIRED & FLAGS CLOSING SOON)
        ===================================================================== */
     const MY_JOBS = [
       {
@@ -2035,6 +2035,31 @@
       return new Date() > parsedDate;
     }
 
+    function isClosingSoon(deadlineStr) {
+      if (!deadlineStr || deadlineStr.toLowerCase().includes("rolling") || deadlineStr.toLowerCase().includes("open")) {
+        return false;
+      }
+      const parsedDate = new Date(deadlineStr);
+      if (isNaN(parsedDate.getTime())) return false;
+      parsedDate.setHours(23, 59, 59, 999);
+      const diffDays = (parsedDate - new Date()) / (1000 * 60 * 60 * 24);
+      return diffDays >= 0 && diffDays <= 4;
+    }
+
+    function shareJobOnWhatsApp(index) {
+      const job = MY_JOBS[index];
+      if (!job) return;
+      const shareText = encodeURIComponent(
+        `🔥 *VERIFIED JOB ALERT* 🔥\n\n` +
+        `📌 *Role:* ${job.title}\n` +
+        `📍 *Location:* ${job.location}\n` +
+        `💰 *Pay:* ${job.salary}\n` +
+        `⏰ *Deadline:* ${job.deadline}\n\n` +
+        `👉 View requirements & direct application portal here:\nhttps://jobsinkenyaandabroad.github.io/kaziconnect/`
+      );
+      window.open(`https://wa.me/?text=${shareText}`, "_blank");
+    }
+
     function renderJobs() {
       const container = document.getElementById("vacanciesContainer");
       if (!container) return;
@@ -2068,8 +2093,9 @@
 
       container.innerHTML = filtered.map((job) => {
         const originalIndex = MY_JOBS.findIndex(j => j.id === job.id);
+        const closingSoon = isClosingSoon(job.deadline);
         return `
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3 flex flex-col justify-between hover:border-emerald-500 transition duration-150">
+          <div class="bg-white p-5 rounded-2xl border ${closingSoon ? 'border-amber-400 ring-1 ring-amber-200' : 'border-slate-200'} shadow-sm space-y-3 flex flex-col justify-between hover:border-emerald-500 transition duration-150">
             <div class="space-y-2">
               <div class="flex justify-between items-start gap-2">
                 <span class="bg-emerald-100 text-emerald-800 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">
@@ -2082,15 +2108,25 @@
               <h3 class="font-bold text-slate-900">
                 ${job.title}
               </h3>
-              <p class="text-xs text-slate-500">
-                <i class="far fa-calendar-alt text-amber-600 mr-1"></i> Deadline: <strong class="text-slate-700">${job.deadline}</strong>
-              </p>
+              <div class="flex flex-wrap items-center justify-between gap-1.5 pt-0.5">
+                <p class="text-xs text-slate-500">
+                  <i class="far fa-calendar-alt text-amber-600 mr-1"></i> Deadline: <strong class="text-slate-700">${job.deadline}</strong>
+                </p>
+                ${closingSoon ? `
+                  <span class="bg-red-100 text-red-700 text-[10px] font-black px-2 py-0.5 rounded-full uppercase animate-pulse">
+                    <i class="fas fa-fire-alt mr-0.5"></i> Closing Soon
+                  </span>
+                ` : ''}
+              </div>
             </div>
 
-            <div class="pt-2 flex flex-col gap-2">
-              <button onclick="openJobDetailsModal(${originalIndex})" class="w-full text-center ${isMemberUnlocked ? 'bg-emerald-600 hover:bg-emerald-700 text-white' : 'bg-slate-900 hover:bg-slate-800 text-white'} font-bold py-2.5 rounded-lg text-xs transition flex items-center justify-center gap-1.5 shadow-sm">
+            <div class="pt-2 flex items-center gap-2">
+              <button onclick="openJobDetailsModal(${originalIndex})" class="flex-1 text-center ${isMemberUnlocked ? 'bg-emerald-600 hover:bg-emerald-700 text-white' : 'bg-slate-900 hover:bg-slate-800 text-white'} font-bold py-2.5 px-3 rounded-lg text-xs transition flex items-center justify-center gap-1.5 shadow-sm">
                 <i class="fas ${isMemberUnlocked ? 'fa-external-link-alt' : 'fa-eye'}"></i>
-                ${isMemberUnlocked ? 'Apply Now (Direct Link & Email)' : 'View Details & How to Apply'}
+                ${isMemberUnlocked ? 'Apply Now' : 'View & Apply'}
+              </button>
+              <button onclick="shareJobOnWhatsApp(${originalIndex})" title="Share this job on WhatsApp" class="bg-[#25D366] hover:bg-emerald-600 text-white font-bold py-2.5 px-3 rounded-lg text-xs transition flex items-center justify-center gap-1 shadow-sm">
+                <i class="fab fa-whatsapp text-sm"></i> Share
               </button>
             </div>
           </div>
@@ -2102,6 +2138,7 @@
       const job = MY_JOBS[index];
       if (!job) return;
 
+      const closingSoon = isClosingSoon(job.deadline);
       const reqListHtml = (job.requirements || []).map(r => `
         <li class="flex items-start gap-2 text-xs text-slate-700">
           <i class="fas fa-check-circle text-emerald-600 mt-0.5 flex-shrink-0"></i>
@@ -2172,9 +2209,12 @@
               <span class="text-emerald-700 font-bold text-sm">${job.salary}</span>
             </div>
             <h3 class="text-lg font-black text-slate-900 mt-2">${job.title}</h3>
-            <p class="text-xs text-amber-700 font-semibold mt-1">
-              <i class="far fa-clock mr-1"></i> Application Deadline: ${job.deadline}
-            </p>
+            <div class="flex flex-wrap items-center justify-between gap-2 mt-1">
+              <p class="text-xs text-amber-700 font-semibold">
+                <i class="far fa-clock mr-1"></i> Application Deadline: ${job.deadline}
+              </p>
+              ${closingSoon ? `<span class="bg-red-100 text-red-700 text-[10px] font-black px-2 py-0.5 rounded-full uppercase">Closing Soon</span>` : ''}
+            </div>
           </div>
 
           <div class="space-y-3 text-xs">
@@ -2197,6 +2237,10 @@
           </div>
 
           ${directApplySectionHtml}
+
+          <button onclick="shareJobOnWhatsApp(${index})" class="w-full bg-[#25D366] hover:bg-emerald-600 text-white font-bold py-2.5 rounded-xl text-xs transition flex items-center justify-center gap-2 shadow-sm">
+            <i class="fab fa-whatsapp text-base"></i> Share This Job on WhatsApp
+          </button>
         </div>
       `;
 
