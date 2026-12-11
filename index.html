@@ -380,7 +380,7 @@
         <div class="flex flex-wrap justify-between items-center border-b border-slate-200 pb-3 gap-2">
           <div>
             <h3 class="font-extrabold text-slate-900 text-lg">Candidate Registrations & Revenue</h3>
-            <p class="text-xs text-slate-500">Paystack M-Pesa Automated • WhatsApp Desk: 0739 658 520</p>
+            <p class="text-xs text-slate-500">Paystack Live M-Pesa Automated • WhatsApp Desk: 0739 658 520</p>
           </div>
           <div class="flex items-center gap-2">
             <button onclick="exportCandidatesCSV()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-300 transition flex items-center gap-1.5">
@@ -443,33 +443,41 @@
 
   <script>
     /* =====================================================================
-       PAYSTACK M-PESA STK PUSH CONFIGURATION
+       PAYSTACK LIVE M-PESA STK PUSH CONFIGURATION
        ===================================================================== */
-    const PAYSTACK_PUBLIC_KEY = "pk_test_457ec0218bfab7f8d46705fe08fadcc79c6136ad";
+    const PAYSTACK_PUBLIC_KEY = "pk_live_9cee01140e1741669356026fff1a28a3e8f9560f";
     const MPESA_PAYMENT_LINE = "0708 743 931";
     const WHATSAPP_DESK_NUMBER = "254739658520";
 
     function triggerMpesaCheckout({ email, phone, amountKES, referencePrefix, onPaymentSuccess }) {
       const cleanPhone = phone.replace(/[^0-9]/g, "");
-      const formattedPhone = cleanPhone.startsWith("254") ? "+" + cleanPhone : "+254" + cleanPhone.slice(-9);
+      if (cleanPhone.length < 9) {
+        alert("Please enter a valid Kenyan M-Pesa phone number (e.g., 0712345678).");
+        return;
+      }
+
+      const localPhone = "0" + cleanPhone.slice(-9);
+      const formattedPhone = "+254" + cleanPhone.slice(-9);
 
       const handler = PaystackPop.setup({
         key: PAYSTACK_PUBLIC_KEY,
-        email: email || `${formattedPhone.replace("+", "")}@kazikenya.co.ke`,
-        amount: amountKES * 100,
+        email: email || `${cleanPhone.slice(-9)}@kazikenya.co.ke`,
+        phone: localPhone,
+        amount: Math.round(amountKES * 100),
         currency: "KES",
-        channels: ["mobile_money"],
-        ref: `${referencePrefix}-${Date.now()}`,
+        channels: ["mobile_money", "card"],
+        ref: `${referencePrefix}-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
         metadata: {
           custom_fields: [
-            { display_name: "Phone Number", variable_name: "phone_number", value: formattedPhone }
+            { display_name: "M-Pesa Phone", variable_name: "mpesa_phone", value: formattedPhone },
+            { display_name: "Package", variable_name: "package_type", value: referencePrefix }
           ]
         },
         callback: function(response) {
           onPaymentSuccess(response.reference);
         },
         onClose: function() {
-          alert("M-Pesa checkout window closed. Click the payment button again whenever you are ready to complete payment.");
+          alert("Payment window closed. If you completed the M-Pesa PIN prompt, wait a few seconds or contact WhatsApp Desk (0739 658 520) with your M-Pesa message.");
         }
       });
 
