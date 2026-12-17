@@ -23,7 +23,7 @@
         <span class="inline-flex items-center justify-center w-5 h-5 bg-blue-600 rounded-full text-white text-[11px]">
           <i class="fab fa-facebook-f"></i>
         </span>
-        <span>Official Community: <strong>16,000+ Followers</strong> • 100 Verified Local, Remote & Overseas Jobs</span>
+        <span>Official Community: <strong>16,000+ Followers</strong> • 110+ Verified Local, Remote & Overseas Jobs</span>
       </div>
       <div class="flex items-center gap-3 text-xs">
         <span class="hidden sm:inline text-slate-300">
@@ -47,7 +47,7 @@
         </div>
       </div>
       <nav class="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm font-semibold text-slate-600">
-        <a href="#vacancies" class="hidden md:inline hover:text-emerald-700 transition">100 Live Jobs</a>
+        <a href="#vacancies" class="hidden md:inline hover:text-emerald-700 transition">Live Jobs</a>
         <a href="#employers" class="hidden md:inline hover:text-emerald-700 transition">For Employers</a>
         <a href="#cv-service" class="hidden lg:flex text-amber-700 bg-amber-50 px-2.5 py-1 rounded-lg border border-amber-200 hover:bg-amber-100 transition items-center gap-1">
           <i class="fas fa-wand-magic-sparkles text-amber-600"></i> CV Revamp (KES 300)
@@ -62,18 +62,18 @@
 
   <!-- Active Member Banner -->
   <div id="memberActiveBanner" class="hidden bg-emerald-700 text-white text-xs py-2.5 px-4 text-center font-semibold shadow-inner">
-    <i class="fas fa-unlock-alt mr-1.5 text-amber-300"></i> <strong>6-Month Member Pass Active!</strong> All 100 direct employer emails, remote platforms, application portals, and procedures are unlocked below.
+    <i class="fas fa-unlock-alt mr-1.5 text-amber-300"></i> <strong>6-Month Member Pass Active!</strong> All direct employer emails, remote platforms, application portals, and procedures are unlocked below.
   </div>
 
   <!-- Hero Section -->
   <section class="bg-gradient-to-b from-slate-900 via-emerald-950 to-slate-900 text-white py-14 px-4">
     <div class="max-w-4xl mx-auto text-center space-y-6">
       <div class="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-400/30 px-3.5 py-1.5 rounded-full text-xs font-semibold text-emerald-300">
-        <i class="fas fa-check-double"></i> 100 Verified Active Opportunities • Instant M-Pesa Auto-Unlock
+        <i class="fas fa-check-double"></i> 110+ Verified Active Opportunities • Instant M-Pesa Auto-Unlock
       </div>
       <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">Verified Jobs in Kenya, Remote & Overseas</h1>
       <p class="text-slate-300 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-        Browse drivers, forklift & machine operators, accountants, nannies/caregivers, NGOs, parastatals, remote AI work, and Gulf/overseas contracts. Pay via M-Pesa STK Push for instant access.
+        Browse drivers, forklift & machine operators, skilled trades (plumbing, welding, electrical, painting), accountants, house managers & nannies, NGOs, parastatals, remote AI work, and Gulf/overseas contracts.
       </p>
 
       <!-- Hero Call-to-Action Buttons -->
@@ -92,20 +92,21 @@
       <div class="bg-white p-2 rounded-2xl shadow-2xl max-w-2xl mx-auto flex flex-col sm:flex-row gap-2 text-slate-800">
         <div class="flex-1 flex items-center px-3 gap-2">
           <i class="fas fa-search text-slate-400"></i>
-          <input type="text" id="jobSearchInput" oninput="filterJobsLive()" placeholder="Search role, skill, or town (e.g. Nanny, Driver, Forklift, Machine Operator, Accountant, Dubai)..." class="w-full text-xs sm:text-sm outline-none py-2 bg-transparent">
+          <input type="text" id="jobSearchInput" oninput="filterJobsLive()" placeholder="Search role, skill, or town (e.g. House Manager, Plumber, Welder, Forklift, Driver, Dubai)..." class="w-full text-xs sm:text-sm outline-none py-2 bg-transparent">
         </div>
         <button onclick="document.getElementById('vacancies').scrollIntoView({behavior:'smooth'})" class="bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm px-6 py-2.5 rounded-xl transition flex items-center justify-center gap-2">
-          Search 100 Jobs
+          Search Active Jobs
         </button>
       </div>
 
       <!-- Quick Filter Pills -->
       <div class="flex flex-wrap justify-center gap-1.5 pt-1 text-xs">
-        <button onclick="setFilterLocation('all')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">All 100 Jobs</button>
+        <button onclick="setFilterLocation('all')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">All Jobs</button>
         <button onclick="setFilterLocation('Driver')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Drivers & Forklift</button>
+        <button onclick="setFilterLocation('Plumbing')" class="bg-amber-900/60 border border-amber-500/40 px-3 py-1 rounded-full text-amber-300 font-medium text-[11px] transition">Skilled Trades</button>
+        <button onclick="setFilterLocation('House')" class="bg-rose-900/60 border border-rose-500/40 px-3 py-1 rounded-full text-rose-200 font-medium text-[11px] transition">House Managers</button>
         <button onclick="setFilterLocation('Operator')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Machine Operators</button>
         <button onclick="setFilterLocation('Accountant')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Accountants</button>
-        <button onclick="setFilterLocation('Nanny')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Nannies & Caregivers</button>
         <button onclick="setFilterLocation('Remote')" class="bg-indigo-900/60 border border-indigo-500/40 px-3 py-1 rounded-full text-indigo-300 font-medium text-[11px] transition">Remote / WFH</button>
         <button onclick="setFilterLocation('Government')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Gov / Parastatal</button>
         <button onclick="setFilterLocation('NGO')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">NGOs / UN</button>
@@ -118,10 +119,9 @@
   <section class="py-6 bg-white border-b border-slate-200 px-4">
     <div class="max-w-6xl mx-auto">
       <div class="flex flex-wrap items-center justify-center gap-6 sm:gap-8 text-slate-600 font-bold text-xs">
-        <span class="flex items-center gap-1.5"><i class="fas fa-industry text-emerald-700"></i> Kenpoly / Twyford / Safal / Unga / Puratos</span>
+        <span class="flex items-center gap-1.5"><i class="fas fa-industry text-emerald-700"></i> BIDCORO / Twyford / Victory Farms / Impala Glass / Kenpoly</span>
+        <span class="flex items-center gap-1.5"><i class="fas fa-tools text-amber-600"></i> Cazini / Platinum Logistics / Meru Poly / HouseHelp</span>
         <span class="flex items-center gap-1.5"><i class="fas fa-laptop-house text-indigo-600"></i> Clickworker / Toloka / Outlier / TELUS</span>
-        <span class="flex items-center gap-1.5"><i class="fas fa-landmark text-emerald-700"></i> KIE / KDF / PPRA / KETRACO / DHA</span>
-        <span class="flex items-center gap-1.5"><i class="fas fa-hands-helping text-amber-600"></i> SHOFCO / Aga Khan / ILO / Save the Children</span>
         <span class="flex items-center gap-1.5"><i class="fas fa-globe text-blue-600"></i> UAE / Qatar / Saudi / UK / Canada</span>
       </div>
     </div>
@@ -132,7 +132,7 @@
     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-6 gap-2">
       <div>
         <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Verified Opportunities</span>
-        <h2 class="text-2xl font-black text-slate-900">100 Active Openings (December 2026)</h2>
+        <h2 class="text-2xl font-black text-slate-900">Active Openings (December 2026)</h2>
         <p class="text-xs text-slate-500 mt-1">Expired deadlines are automatically removed. Click <strong>"View & Apply"</strong> or share jobs on WhatsApp.</p>
       </div>
       <div class="flex items-center gap-3">
@@ -163,9 +163,9 @@
             <option value="all">All Trades & Skills</option>
             <option value="Security">Security Guard</option>
             <option value="Driver">Driver / Logistics / Forklift</option>
-            <option value="Healthcare">Healthcare / Nurse / Nanny</option>
+            <option value="Healthcare">Healthcare / Nurse / House Manager</option>
             <option value="Hospitality">Hospitality / Chef</option>
-            <option value="Construction">Machine Operator / Technical</option>
+            <option value="Construction">Plumbing / Welding / Machine Operator</option>
           </select>
           <select id="empFilterPassport" onchange="filterCandidateBank()" class="text-xs border border-slate-300 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-emerald-600 bg-white font-medium">
             <option value="all">All Locations / Statuses</option>
@@ -224,7 +224,7 @@
       <div class="text-center pb-6 border-b border-slate-100">
         <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full uppercase">Instant M-Pesa STK Push & Auto-Unlock</span>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-2">6-Month Member Registration</h2>
-        <p class="text-xs sm:text-sm text-slate-500 mt-1">Complete your details below and pay via M-Pesa prompt on your phone. All 100 direct employer emails & portals unlock automatically the moment payment completes.</p>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">Complete your details below and pay via M-Pesa prompt on your phone. All direct employer emails & portals unlock automatically the moment payment completes.</p>
       </div>
 
       <form id="candidateForm" onsubmit="handleRegistrationSubmit(event)" class="mt-6 space-y-4">
@@ -262,12 +262,12 @@
             <select id="regField" class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-emerald-600 outline-none bg-white">
               <option>Driver / Logistics / Forklift</option>
               <option>Machine Operator / Manufacturing</option>
+              <option>Construction / Electrical / Plumbing</option>
               <option>Accounting / Finance / Audit</option>
               <option>Nanny / Caregiver / Nursing</option>
               <option>Administration / Reception / Cashier</option>
               <option>General Work / Factory</option>
               <option>Security Guard / Watchman</option>
-              <option>Construction / Electrical / Plumbing</option>
               <option>Hospitality / Waiter / Barista / Chef</option>
             </select>
           </div>
@@ -321,7 +321,7 @@
       </div>
       <div>
         <h3 class="text-lg font-black text-slate-900">6-Month Member Access</h3>
-        <p class="text-xs text-slate-500 mt-1">Enter your private Member Passcode to unlock all 100 direct employer links and emails.</p>
+        <p class="text-xs text-slate-500 mt-1">Enter your private Member Passcode to unlock all direct employer links and emails.</p>
       </div>
       <form onsubmit="verifyMemberCode(event)" class="space-y-3">
         <input type="password" id="memberCodeInput" required placeholder="Enter Private Member Passcode" autocomplete="off" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-center text-base font-mono tracking-widest outline-none focus:ring-2 focus:ring-amber-500">
@@ -380,7 +380,7 @@
         <div class="flex flex-wrap justify-between items-center border-b border-slate-200 pb-3 gap-2">
           <div>
             <h3 class="font-extrabold text-slate-900 text-lg">Candidate Registrations & Revenue</h3>
-            <p class="text-xs text-slate-500">Paystack Live M-Pesa Automated • WhatsApp Desk: 0739 658 520</p>
+            <p class="text-xs text-slate-500">Paystack M-Pesa Automated • WhatsApp Desk: 0739 658 520</p>
           </div>
           <div class="flex items-center gap-2">
             <button onclick="exportCandidatesCSV()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-300 transition flex items-center gap-1.5">
@@ -443,41 +443,34 @@
 
   <script>
     /* =====================================================================
-       PAYSTACK LIVE M-PESA STK PUSH CONFIGURATION
+       PAYSTACK M-PESA STK PUSH CONFIGURATION
+       Swap pk_test_... for your pk_live_... key once Paystack Live is approved
        ===================================================================== */
-    const PAYSTACK_PUBLIC_KEY = "pk_live_9cee01140e1741669356026fff1a28a3e8f9560f";
+    const PAYSTACK_PUBLIC_KEY = "pk_test_457ec0218bfab7f8d46705fe08fadcc79c6136ad";
     const MPESA_PAYMENT_LINE = "0708 743 931";
     const WHATSAPP_DESK_NUMBER = "254739658520";
 
     function triggerMpesaCheckout({ email, phone, amountKES, referencePrefix, onPaymentSuccess }) {
       const cleanPhone = phone.replace(/[^0-9]/g, "");
-      if (cleanPhone.length < 9) {
-        alert("Please enter a valid Kenyan M-Pesa phone number (e.g., 0712345678).");
-        return;
-      }
-
-      const localPhone = "0" + cleanPhone.slice(-9);
-      const formattedPhone = "+254" + cleanPhone.slice(-9);
+      const formattedPhone = cleanPhone.startsWith("254") ? "+" + cleanPhone : "+254" + cleanPhone.slice(-9);
 
       const handler = PaystackPop.setup({
         key: PAYSTACK_PUBLIC_KEY,
-        email: email || `${cleanPhone.slice(-9)}@kazikenya.co.ke`,
-        phone: localPhone,
-        amount: Math.round(amountKES * 100),
+        email: email || `${formattedPhone.replace("+", "")}@kazikenya.co.ke`,
+        amount: amountKES * 100,
         currency: "KES",
         channels: ["mobile_money", "card"],
-        ref: `${referencePrefix}-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+        ref: `${referencePrefix}-${Date.now()}`,
         metadata: {
           custom_fields: [
-            { display_name: "M-Pesa Phone", variable_name: "mpesa_phone", value: formattedPhone },
-            { display_name: "Package", variable_name: "package_type", value: referencePrefix }
+            { display_name: "Phone Number", variable_name: "phone_number", value: formattedPhone }
           ]
         },
         callback: function(response) {
           onPaymentSuccess(response.reference);
         },
         onClose: function() {
-          alert("Payment window closed. If you completed the M-Pesa PIN prompt, wait a few seconds or contact WhatsApp Desk (0739 658 520) with your M-Pesa message.");
+          alert("M-Pesa checkout window closed. Click the payment button again whenever you are ready to complete payment.");
         }
       });
 
@@ -522,7 +515,7 @@
 
         heroBtn.classList.remove("bg-amber-400", "hover:bg-amber-300", "text-slate-950", "border-amber-200");
         heroBtn.classList.add("bg-emerald-700", "hover:bg-emerald-600", "text-white", "border-emerald-400");
-        heroBtnText.innerText = "Member Pass Active — All 100 Links Unlocked";
+        heroBtnText.innerText = "Member Pass Active — All Links Unlocked";
 
         banner.classList.remove("hidden");
       } else {
@@ -578,7 +571,7 @@
         closeMemberUnlockModal();
         updateMemberUIState();
         renderJobs();
-        alert("ACCESS UNLOCKED!\n\nWelcome! You can now open any of the 100 active jobs and apply directly via the employer's official email, remote platform, or portal link.");
+        alert("ACCESS UNLOCKED!\n\nWelcome! You can now open any active job and apply directly via the employer's official email, remote platform, or portal link.");
       } else {
         document.getElementById("memberCodeError").classList.remove("hidden");
       }
@@ -647,9 +640,9 @@
         initials: "FW",
         badgeColor: "bg-blue-100 text-blue-800",
         name: "Faith W.",
-        locationRole: "Mombasa • Caregiver / Nanny",
+        locationRole: "Mombasa • House Manager / Caregiver",
         experience: "3 Years Pediatric & Elderly Homecare",
-        salary: "KES 50,000 – 70,000/mo",
+        salary: "KES 30,000 – 50,000/mo",
         status: "UK / Gulf Ready • BLS & First Aid Certified",
         phone: "+254 722 890 432",
         email: "faith.wanjiku.rn@yahoo.com",
@@ -689,9 +682,9 @@
         initials: "PO",
         badgeColor: "bg-slate-200 text-slate-800",
         name: "Peter O.",
-        locationRole: "Kisumu • CNC & Plant Machine Operator",
-        experience: "5 Years Packaging & Extrusion Machinery",
-        salary: "KES 45,000 – 65,000/mo",
+        locationRole: "Kisumu • Plumber / Welder / Machine Operator",
+        experience: "5 Years Pipework, Arc Welding & Plant Maintenance",
+        salary: "KES 40,000 – 65,000/mo",
         status: "NITA Grade I • Clean Good Conduct",
         phone: "+254 718 903 774",
         email: "peter.odhiambo.elec@gmail.com",
@@ -770,15 +763,255 @@
     }
 
     /* =====================================================================
-       100 VERIFIED ACTIVE OPPORTUNITIES (DEC 2026 - JAN 2027 DEADLINES)
+       ALL ACTIVE VERIFIED OPPORTUNITIES (INCLUDING LATEST DEC 2026 BATCH)
        ===================================================================== */
     const MY_JOBS = [
+      // --- LATEST DECEMBER 2026 BATCH: SKILLED TRADES, FORKLIFT, DRIVING & HOUSE MANAGERS ---
+      {
+        id: 113,
+        title: "Forklift Operator (Factory & Shipping)",
+        location: "Nairobi (BIDCORO Africa Ltd)",
+        salary: "Competitive Manufacturing Scale",
+        deadline: "30 December 2026",
+        education: "KCSE Certificate + Valid Forklift Operating License",
+        experience: "2+ years operating forklifts in manufacturing/FMCG warehouses",
+        requirements: [
+          "Valid Kenyan forklift license and clean safety record",
+          "Transport materials per production schedule and shipping orders",
+          "Clean DCI Certificate of Good Conduct"
+        ],
+        applyUrl: "https://www.myjobmag.co.ke/jobs-by-title/forklift-operators",
+        applyEmail: "",
+        applyProcedure: "1. Open MyJobMag Kenya Forklift listings above. 2. Select 'Forklift Operator at BIDCORO Africa Ltd' and submit your CV and forklift license.",
+        benefits: "Medical cover, shift overtime allowances, statutory NSSF/SHIF.",
+        category: "Driver / Logistics / Forklift",
+        active: true
+      },
+      {
+        id: 114,
+        title: "Forklift Operator (Tile Adhesive Operations)",
+        location: "Kajiado (Twyford Tile)",
+        salary: "KES 38,000 - 50,000/mo",
+        deadline: "28 December 2026",
+        education: "KCSE Certificate + Valid Forklift Certification",
+        experience: "2+ years safe warehouse & production forklift operation",
+        requirements: [
+          "Safety-conscious operator supporting tile adhesive production lines",
+          "Ability to load, offload, and stack heavy pallets without damage",
+          "Willingness to work shift rotations in Kajiado"
+        ],
+        applyUrl: "https://www.myjobmag.co.ke/jobs-by-title/forklift-operators",
+        applyEmail: "hr.kenya@twyfordtile.com",
+        applyProcedure: "1. Email your CV and Forklift license copy to hr.kenya@twyfordtile.com or apply via MyJobMag Kenya.",
+        benefits: "Production bonuses, safety PPE, medical insurance.",
+        category: "Driver / Logistics / Forklift",
+        active: true
+      },
+      {
+        id: 115,
+        title: "Forklift Operator (Warehouse & Cold Chain)",
+        location: "Homa Bay (Victory Farms)",
+        salary: "Competitive Aquaculture Scale",
+        deadline: "28 December 2026",
+        education: "KCSE Certificate + Valid Forklift License",
+        experience: "1–2+ years warehouse pallet stacking and loading",
+        requirements: [
+          "Safely operate forklifts and related material-handling equipment",
+          "Clean accident-free safety record",
+          "Based in or willing to relocate to Homa Bay"
+        ],
+        applyUrl: "https://www.myjobmag.co.ke/jobs-by-title/forklift-operators",
+        applyEmail: "",
+        applyProcedure: "1. Visit MyJobMag Kenya Forklift Operators page and apply directly to 'Forklift Operator at Victory Farms'.",
+        benefits: "Medical cover, overtime pay, career progression.",
+        category: "Driver / Logistics / Forklift",
+        active: true
+      },
+      {
+        id: 116,
+        title: "Forklift Operator (Glass Factory & Warehouse)",
+        location: "Nairobi (Impala Glass Industries)",
+        salary: "KES 35,000 - 48,000/mo",
+        deadline: "27 December 2026",
+        education: "KCSE Certificate + Valid Forklift Certification",
+        experience: "Minimum 1 year factory or warehouse forklift experience",
+        requirements: [
+          "Valid forklift license/certification",
+          "High precision handling fragile glass/industrial cargo",
+          "Clean DCI Certificate of Good Conduct"
+        ],
+        applyUrl: "https://www.careerjet.co.ke/forklift-operator-jobs",
+        applyEmail: "",
+        applyProcedure: "1. Open Careerjet Kenya Forklift listings and apply to 'Forklift Operator at Impala Glass Industries'.",
+        benefits: "Factory safety gear, medical cover, statutory benefits.",
+        category: "Driver / Logistics / Forklift",
+        active: true
+      },
+      {
+        id: 117,
+        title: "General Worker (Plumber / Mason)",
+        location: "Nairobi (Platinum Outsourcing and Logistics)",
+        salary: "KES 30,000 - 42,000/mo",
+        deadline: "30 December 2026",
+        education: "NITA Trade Test Certificate in Plumbing or Masonry",
+        experience: "1–2+ years routine factory plumbing and masonry maintenance",
+        requirements: [
+          "Support the Engineering team keeping factory buildings safe and functional",
+          "Hands-on pipe repairs, leak fixes, and masonry patching",
+          "Clean Certificate of Good Conduct"
+        ],
+        applyUrl: "https://www.myjobmag.co.ke/jobs-by-title/plumbing",
+        applyEmail: "hr@platinumlogistics.co.ke",
+        applyProcedure: "1. Email your CV and NITA trade certificate to hr@platinumlogistics.co.ke or apply via MyJobMag Kenya.",
+        benefits: "PPE provided, medical cover, overtime allowances.",
+        category: "Construction / Electrical / Plumbing",
+        active: true
+      },
+      {
+        id: 118,
+        title: "Skilled Trades Pool (Plumbers, Electricians, Welders, Painters & Mechanics)",
+        location: "Nationwide Kenya (65 Vacancies - Cazini)",
+        salary: "KES 30,000 - 65,000/mo",
+        deadline: "31 December 2026",
+        education: "NITA Trade Test / Craft Certificate / Diploma",
+        experience: "1+ year hands-on artisan/technical trade experience",
+        requirements: [
+          "Active openings for Electricians, Plumbers, Welders, Painters, Masons & Carpenters",
+          "Relevant trade certification (EPRA license added advantage for electricians)",
+          "Clean DCI Certificate of Good Conduct"
+        ],
+        applyUrl: "https://jobs.cazini.co.ke/jobs/skilled-trades-jobs-in-kenya",
+        applyEmail: "",
+        applyProcedure: "1. Visit Cazini Skilled Trades portal above. 2. Filter your specific trade (Plumbing, Welding, Electrical, Painting) and apply directly.",
+        benefits: "Direct employer placements across Kenya.",
+        category: "Construction / Electrical / Plumbing",
+        active: true
+      },
+      {
+        id: 119,
+        title: "Plumbing Technician (Institutional Maintenance)",
+        location: "Meru (Meru National Polytechnic)",
+        salary: "Public Institutional Scale",
+        deadline: "27 December 2026",
+        education: "Craft Certificate in Plumbing",
+        experience: "1+ year institutional or commercial plumbing maintenance",
+        requirements: [
+          "Craft Certificate in Plumbing from a recognized institution",
+          "Clean DCI Certificate of Good Conduct"
+        ],
+        applyUrl: "https://www.myjobmag.co.ke/jobs-by-title/plumbing",
+        applyEmail: "",
+        applyProcedure: "1. Visit MyJobMag Kenya Plumbing listings and follow the Meru National Polytechnic application instructions.",
+        benefits: "Institutional medical cover and statutory benefits.",
+        category: "Construction / Electrical / Plumbing",
+        active: true
+      },
+      {
+        id: 120,
+        title: "House Help / Nanny (Cooking, Cleaning & Childcare)",
+        location: "Nyali, Mombasa (House Managers Section)",
+        salary: "KES 30,000/mo",
+        deadline: "31 December 2026",
+        education: "KCSE Certificate / Hospitality or Childcare Experience",
+        experience: "2+ years verifiable housekeeping and childcare experience",
+        requirements: [
+          "Strong cooking, cleaning, and childcare skills",
+          "National ID and clean Certificate of Good Conduct preferred",
+          "Based in or able to commute/relocate to Nyali, Mombasa"
+        ],
+        applyUrl: "https://househelp.co.ke/jobs/",
+        applyEmail: "",
+        applyProcedure: "1. Visit HouseHelp Kenya portal above. 2. Locate 'House help needed in Nyali, Mombasa (KSh 30,000/mo)' and apply free with a short message.",
+        benefits: "High monthly pay (KES 30,000/mo), direct employer contact.",
+        category: "Nanny / Caregiver / Nursing",
+        active: true
+      },
+      {
+        id: 121,
+        title: "Live-In Housekeeper & Family Cook",
+        location: "Rarieda, Siaya (House Managers Section)",
+        salary: "KES 18,000 - 20,000/mo",
+        deadline: "31 December 2026",
+        education: "KCSE Certificate",
+        experience: "2+ years cooking, cleaning, laundry, and ironing",
+        requirements: [
+          "ID Verified, Good Conduct & Chief's letter preferred",
+          "2+ referees who know the candidate well",
+          "Age 25–35 preferred"
+        ],
+        applyUrl: "https://househelp.co.ke/jobs/",
+        applyEmail: "",
+        applyProcedure: "1. Open HouseHelp Kenya portal above. 2. Select 'Housekeeper cum cook - Rarieda, Siaya' and send your application message directly to the employer.",
+        benefits: "Live-in accommodation provided, meals included.",
+        category: "Nanny / Caregiver / Nursing",
+        active: true
+      },
+      {
+        id: 122,
+        title: "Live-In Nanny & House Manager (Childcare & Baking)",
+        location: "Dagoretti North, Nairobi (House Managers Section)",
+        salary: "KES 15,000/mo",
+        deadline: "31 December 2026",
+        education: "KCSE Certificate",
+        experience: "1–2+ years childcare, tutoring, cooking, and baking",
+        requirements: [
+          "Skilled in cooking, baking, laundry, ironing, and homework tutoring",
+          "Honest, patient, and organized with children",
+          "Clean Certificate of Good Conduct preferred"
+        ],
+        applyUrl: "https://househelp.co.ke/jobs/",
+        applyEmail: "",
+        applyProcedure: "1. Open HouseHelp Kenya portal above and apply directly to 'Nanny - Dagoretti North, Nairobi'.",
+        benefits: "Live-in room and board provided.",
+        category: "Nanny / Caregiver / Nursing",
+        active: true
+      },
+      {
+        id: 123,
+        title: "Daybug / Live-Out House Help (Toddler Care & Housekeeping)",
+        location: "Kamukunji, Nairobi (House Managers Section)",
+        salary: "KES 10,000/mo",
+        deadline: "31 December 2026",
+        education: "KCSE Certificate",
+        experience: "1+ year housekeeping, cooking, and toddler care",
+        requirements: [
+          "ID Verified with clean DCI Certificate of Good Conduct",
+          "Punctual and reliable for live-out (daybug) schedule"
+        ],
+        applyUrl: "https://househelp.co.ke/jobs/",
+        applyEmail: "",
+        applyProcedure: "1. Visit HouseHelp Kenya portal above and apply to 'House keeping - Kamukunji, Nairobi'.",
+        benefits: "Daybug schedule (return home daily).",
+        category: "Nanny / Caregiver / Nursing",
+        active: true
+      },
+      {
+        id: 124,
+        title: "Live-Out Family Cook (House Managers Section)",
+        location: "Karen, Nairobi (House Girls Village & Bureau)",
+        salary: "KES 25,000/mo",
+        deadline: "31 December 2026",
+        education: "KCSE Certificate / Culinary Training Added Advantage",
+        experience: "2+ years preparing fresh Kenyan & family meals",
+        requirements: [
+          "Meal planning, shopping lists, and high kitchen hygiene standards",
+          "Honest, reliable, and respectful communication",
+          "Available for full-time live-out schedule in Karen"
+        ],
+        applyUrl: "https://www.housegirlsvillage.co.ke/2025/12/house-girls-jobs-available-high-paying.html",
+        applyEmail: "housegirlsvillage@gmail.com",
+        applyProcedure: "1. Email your CV to housegirlsvillage@gmail.com or WhatsApp House Girls Village Bureau (0726 699 446) quoting 'Family Cook - Karen'.",
+        benefits: "Competitive KES 25,000/mo live-out salary.",
+        category: "Nanny / Caregiver / Nursing",
+        active: true
+      },
+      // --- RETAINED VERIFIED JOBS ---
       {
         id: 64,
         title: "Certified Forklift Operator - Manufacturing & Warehouse",
         location: "Nairobi, Mombasa Road (Kenpoly Manufacturers Limited)",
         salary: "KES 38,000 - 52,000/mo",
-        deadline: "14 December 2026",
+        deadline: "18 December 2026",
         education: "KCSE Certificate + Valid NTSA / DOSHS Forklift Operating License",
         experience: "2+ years operating counterbalance/reach forklifts in a busy manufacturing plant",
         requirements: [
@@ -788,7 +1021,7 @@
         ],
         applyUrl: "https://www.kenpoly.com",
         applyEmail: "jobs@kenpoly.com",
-        applyProcedure: "1. Email your CV, Forklift License copy, and Good Conduct certificate to jobs@kenpoly.com with subject 'Forklift Operator' before 14 December 2026.",
+        applyProcedure: "1. Email your CV, Forklift License copy, and Good Conduct certificate to jobs@kenpoly.com with subject 'Forklift Operator'.",
         benefits: "Medical cover, shift overtime allowances, safety PPE, NSSF/SHIF.",
         category: "Driver / Logistics / Forklift",
         active: true
@@ -808,28 +1041,8 @@
         ],
         applyUrl: "https://qsourcing.com/jobs",
         applyEmail: "recruitment@qsourcing.com",
-        applyProcedure: "1. Submit your CV and valid Forklift license via qsourcing.com/jobs or email recruitment@qsourcing.com indicating your preferred town (Nairobi, Mombasa, or Machakos).",
+        applyProcedure: "1. Submit your CV and valid Forklift license via qsourcing.com/jobs or email recruitment@qsourcing.com indicating your preferred town.",
         benefits: "Comprehensive medical insurance, overtime pay, statutory benefits.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 66,
-        title: "Certified Forklift Operator (Furniture & Mattress Warehouse)",
-        location: "Nairobi, Industrial Area (Moko Home + Living)",
-        salary: "KES 36,000 - 46,000/mo",
-        deadline: "15 December 2026",
-        education: "KCSE Certificate + Certified Forklift Operating Permit",
-        experience: "2+ years operating gas/electric forklifts in high-bay storage",
-        requirements: [
-          "Zero-damage precision handling of bulky mattresses, foam blocks, and pallets",
-          "Strong teamwork with warehouse pickers and dispatch clerks",
-          "Valid Certificate of Good Conduct"
-        ],
-        applyUrl: "https://moko.co.ke/careers",
-        applyEmail: "careers@moko.co.ke",
-        applyProcedure: "1. Visit moko.co.ke/careers or send your CV and Forklift license copy to careers@moko.co.ke.",
-        benefits: "Staff medical cover, lunch meals, performance bonuses.",
         category: "Driver / Logistics / Forklift",
         active: true
       },
@@ -854,46 +1067,6 @@
         active: true
       },
       {
-        id: 68,
-        title: "Courier Hub Forklift Operator",
-        location: "Nairobi, Central Hub (Fargo Courier)",
-        salary: "KES 38,000 - 50,000/mo",
-        deadline: "16 December 2026",
-        education: "KCSE Certificate + Valid Forklift License",
-        experience: "2+ years handling parcel cages, heavy freight pallets, and loading bays",
-        requirements: [
-          "Valid Forklift Operator certificate and clean police clearance",
-          "High integrity for handling high-value courier consignments",
-          "Flexible for early morning / evening hub dispatch shifts"
-        ],
-        applyUrl: "https://www.fargocourier.co.ke/careers",
-        applyEmail: "recruitment@fargocourier.co.ke",
-        applyProcedure: "1. Send your CV and Forklift certificate to recruitment@fargocourier.co.ke with 'Forklift Operator' as subject.",
-        benefits: "Medical insurance, pension, night shift allowance.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 69,
-        title: "Cardboard & Boiler Machine Operators (10 Posts)",
-        location: "Kajiado / Kitengela (Twyford Tile)",
-        salary: "KES 40,000 - 58,000/mo",
-        deadline: "15 December 2026",
-        education: "Certificate or Diploma in Mechanical / Production Engineering (NITA Grade I/II)",
-        experience: "2+ years operating corrugated box machinery or industrial steam boilers",
-        requirements: [
-          "Boiler Operator: Valid DOSHS Boiler Operation certificate",
-          "Cardboard Operator: Experience setting up slotting, printing, and die-cutting lines",
-          "Willingness to work 8-hour factory shift rotations"
-        ],
-        applyUrl: "https://www.linkedin.com/company/twyford-ceramics/jobs",
-        applyEmail: "hr.kenya@twyfordtile.com",
-        applyProcedure: "1. Email your CV and NITA/Boiler certificates to hr.kenya@twyfordtile.com.",
-        benefits: "Production bonuses, medical cover, safety gear, overtime pay.",
-        category: "Machine Operator / Manufacturing",
-        active: true
-      },
-      {
         id: 70,
         title: "Slitting Line & Tube Mill Machine Operators (8 Posts)",
         location: "Nairobi, Mombasa Road (Safal Group - Mabati Rolling Mills)",
@@ -910,46 +1083,6 @@
         applyEmail: "",
         applyProcedure: "1. Visit Safal Group Careers portal (safalgroup.com/careers). 2. Filter Country: 'Kenya' and apply online.",
         benefits: "Comprehensive medical scheme, pension, production incentives.",
-        category: "Machine Operator / Manufacturing",
-        active: true
-      },
-      {
-        id: 71,
-        title: "Milk Filling & Dairy Packaging Machine Operators (4 Posts)",
-        location: "Nairobi & Nyandarua (Jamii Maziwa / Kinangop Dairy)",
-        salary: "KES 35,000 - 48,000/mo",
-        deadline: "12 December 2026",
-        education: "Certificate or Diploma in Food Technology, Dairy Science, or Mechanical Engineering",
-        experience: "2+ years operating automated UHT/pouch milk filling machines & CIP sterilization",
-        requirements: [
-          "Experience with automated pouch/carton sealing and date-coding machinery",
-          "Valid Food Handlers medical certificate",
-          "Strong hygiene and GMP compliance"
-        ],
-        applyUrl: "",
-        applyEmail: "humanresources@kinangopdairy.co.ke",
-        applyProcedure: "1. Send your CV and Food/Technical certificates to humanresources@kinangopdairy.co.ke.",
-        benefits: "Medical cover, shift allowances, dairy staff welfare.",
-        category: "Machine Operator / Manufacturing",
-        active: true
-      },
-      {
-        id: 72,
-        title: "Batching Plant & Block-Making Machine Operator",
-        location: "Bungoma County (TARO Links Construction)",
-        salary: "KES 45,000 - 60,000/mo",
-        deadline: "14 December 2026",
-        education: "Diploma in Mechanical Engineering or Plant Operation Certificate",
-        experience: "3+ years operating automated concrete batching plants & hydraulic block machines",
-        requirements: [
-          "Ability to calibrate aggregate/cement mix ratios and perform routine hydraulic maintenance",
-          "Ready for immediate deployment in Bungoma",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "",
-        applyEmail: "jobs@tarolinks.co.ke",
-        applyProcedure: "1. Email your CV and Mechanical/Plant certificates to jobs@tarolinks.co.ke.",
-        benefits: "Site housing allowance, medical cover, overtime pay.",
         category: "Machine Operator / Manufacturing",
         active: true
       },
@@ -974,146 +1107,6 @@
         active: true
       },
       {
-        id: 74,
-        title: "IML Injection Molding & Flexible Packaging Machine Operators",
-        location: "Nairobi, Mombasa Road (Bridge Talent Group Client)",
-        salary: "KES 40,000 - 55,000/mo",
-        deadline: "18 December 2026",
-        education: "Certificate or Diploma in Polymer / Mechanical / Electrical Engineering",
-        experience: "2+ years operating injection molding (IML) or CPP/stretch film extrusion lines",
-        requirements: [
-          "Knowledge of mold changeovers, temperature barrel settings, and cycle optimization",
-          "Willingness to work day/night manufacturing shifts",
-          "Clean police clearance"
-        ],
-        applyUrl: "https://bridgetalent.co.ke/jobs",
-        applyEmail: "cv@bridgetalent.co.ke",
-        applyProcedure: "1. Send your CV to cv@bridgetalent.co.ke with 'Machine Operator' as the subject.",
-        benefits: "Medical cover, night shift allowance, performance bonuses.",
-        category: "Machine Operator / Manufacturing",
-        active: true
-      },
-      {
-        id: 75,
-        title: "Assistant Technical Packaging Machine Operator",
-        location: "Eldoret, Uasin Gishu County (Unga Holding)",
-        salary: "KES 42,000 - 58,000/mo",
-        deadline: "16 December 2026",
-        education: "Diploma in Mechanical / Mechatronic Engineering or Food Processing",
-        experience: "2+ years operating Fawema / automated flour & grain packaging lines",
-        requirements: [
-          "Strong troubleshooting of pneumatic sensors, weighers, and bagging sealers",
-          "Commitment to ISO 22000 food safety and GMP standards",
-          "Based in or willing to relocate to Eldoret"
-        ],
-        applyUrl: "https://unga-group.com/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit Unga Group Careers portal (unga-group.com/careers) and submit your CV online.",
-        benefits: "Corporate medical scheme, pension, production bonuses.",
-        category: "Machine Operator / Manufacturing",
-        active: true
-      },
-      {
-        id: 76,
-        title: "Turbine & Boiler Plant Operators (4 Posts)",
-        location: "Thika, Kiambu County (MSVL Group)",
-        salary: "KES 50,000 - 72,000/mo",
-        deadline: "14 December 2026",
-        education: "Diploma in Mechanical Engineering (Plant Option)",
-        experience: "3–5 years operating industrial steam turbines, generators, and high-pressure boilers",
-        requirements: [
-          "Valid DOSHS Boiler / Steam Plant certification",
-          "Strong preventive maintenance and pressure/temperature log monitoring skills",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "",
-        applyEmail: "hr@msvlgroup.com",
-        applyProcedure: "1. Email your CV and Plant Engineering certificates to hr@msvlgroup.com.",
-        benefits: "Comprehensive medical cover, pension, shift allowances.",
-        category: "Machine Operator / Manufacturing",
-        active: true
-      },
-      {
-        id: 77,
-        title: "Hospital Accountant & Billing Officer (2 Posts)",
-        location: "Mombasa County (Acorn Hospital Mombasa)",
-        salary: "KES 55,000 - 85,000/mo",
-        deadline: "15 December 2026",
-        education: "Bachelor's Degree in Accounting/Finance + CPA(K) / CPA Part II",
-        experience: "2+ years in hospital accounting, SHA/insurance reconciliations, and budgeting",
-        requirements: [
-          "Proficiency in QuickBooks / Sage / HMIS billing modules and Excel",
-          "Strong internal controls, supplier reconciliations, and statutory tax filing (iTax)",
-          "Based in Mombasa"
-        ],
-        applyUrl: "",
-        applyEmail: "hr@acornhospital.co.ke",
-        applyProcedure: "1. Send your CV, CPA certificates, and cover letter to hr@acornhospital.co.ke before 15 December 2026.",
-        benefits: "Hospital medical cover for self and dependents, pension.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 78,
-        title: "Tax Compliance Accountant (Export & Agribusiness)",
-        location: "Naivasha, Nakuru County (Excelon Limited Client)",
-        salary: "KES 200,000 - 300,000/mo",
-        deadline: "12 December 2026",
-        education: "Bachelor's Degree in Commerce/Finance + CPA(K) & ICPAK Member",
-        experience: "4+ years managing KRA VAT refunds, transfer pricing, customs & corporate tax audits",
-        requirements: [
-          "Proven track record handling KRA iTax compliance and export zero-rated VAT claims",
-          "Strong ERP accounting and financial reporting skills",
-          "Willingness to work in Naivasha"
-        ],
-        applyUrl: "https://www.myjobmag.co.ke",
-        applyEmail: "recruitment@excelon.co.ke",
-        applyProcedure: "1. Email your CV and ICPAK membership certificate to recruitment@excelon.co.ke.",
-        benefits: "Executive medical insurance, pension, relocation/housing allowance.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 79,
-        title: "Project Accountant (NGO Grants & QuickBooks)",
-        location: "Nairobi & Wajir Field Support (Climate and Health Connect - NGO)",
-        salary: "KES 85,000 - 120,000/mo",
-        deadline: "14 December 2026",
-        education: "Bachelor's Degree in Accounting or Finance + CPA Part II / CPA(K)",
-        experience: "3+ years coding donor project expenditure in QuickBooks and preparing grant reports",
-        requirements: [
-          "Strong mastery of QuickBooks, donor budget tracking, and field imprest audits",
-          "Clean police Certificate of Good Conduct",
-          "Ability to support field teams in Wajir/Nairobi"
-        ],
-        applyUrl: "",
-        applyEmail: "careers@climatehealthconnect.org",
-        applyProcedure: "1. Send your CV and cover letter to careers@climatehealthconnect.org with subject 'Project Accountant'.",
-        benefits: "NGO medical scheme, pension, field travel per diems.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 80,
-        title: "Senior Accountant - Mastercard Foundation Scholars Program",
-        location: "Nairobi (United States International University - USIU-Africa)",
-        salary: "University Senior Administrative Scale",
-        deadline: "16 December 2026",
-        education: "Bachelor's Degree in Accounting/Finance + CPA(K) / ACCA",
-        experience: "5+ years managing multi-million donor scholarship grants and financial audits",
-        requirements: [
-          "Active member of ICPAK in good standing",
-          "Experience with ERP financial systems, student stipend disbursements, and donor compliance",
-          "High analytical and reporting precision"
-        ],
-        applyUrl: "https://www.usiu.ac.ke/careers",
-        applyEmail: "hr@usiu.ac.ke",
-        applyProcedure: "1. Visit USIU-Africa Careers portal or email your CV and testimonials to hr@usiu.ac.ke.",
-        benefits: "Comprehensive medical insurance, pension, tuition waiver benefits.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
         id: 81,
         title: "Accountant (Clean Energy Manufacturing)",
         location: "Nairobi, Ruiru (BURN Manufacturing)",
@@ -1130,46 +1123,6 @@
         applyEmail: "",
         applyProcedure: "1. Visit BURN Manufacturing Careers portal (burnstoves.com/careers) and apply online.",
         benefits: "Medical cover, pension, staff lunch, performance bonus.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 82,
-        title: "Junior Accountant & Daily Sales Reconciliations Officer",
-        location: "Nairobi (BBROOD Kenya)",
-        salary: "KES 38,000 - 50,000/mo",
-        deadline: "12 December 2026",
-        education: "Diploma in Accounting / BCom + CPA Section 3/4",
-        experience: "1–2 years reconciling M-Pesa till sales, bank statements, petty cash, and supplier invoices",
-        requirements: [
-          "High accuracy in daily retail POS and M-Pesa paybill reconciliations",
-          "Proficiency in Excel and accounting software",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "",
-        applyEmail: "hr@bbrood.co.ke",
-        applyProcedure: "1. Email your CV and CPA transcripts to hr@bbrood.co.ke.",
-        benefits: "Medical cover, statutory benefits, career progression.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 83,
-        title: "Accountant I (ChildFund International - NGO)",
-        location: "Nairobi (ChildFund International - NGO)",
-        salary: "NGO Remuneration Scale",
-        deadline: "15 December 2026",
-        education: "Bachelor's Degree in Accounting/Finance + CPA(K)",
-        experience: "3+ years in INGO financial reporting, partner sub-grant audits, and statutory compliance",
-        requirements: [
-          "Active ICPAK member with strong donor compliance background",
-          "Commitment to Child Safeguarding standards",
-          "Clean police Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.childfund.org/careers",
-        applyEmail: "",
-        applyProcedure: "1. Open ChildFund International Careers portal. 2. Filter Country: 'Kenya' and apply online.",
-        benefits: "International medical insurance, pension, life cover.",
         category: "Accounting / Finance / Audit",
         active: true
       },
@@ -1194,66 +1147,6 @@
         active: true
       },
       {
-        id: 85,
-        title: "Company Drivers (2 Posts - Water & Sanitation Utility)",
-        location: "Othaya / Nyeri County (Othaya-Mukurweini Water & Sanitation PLC)",
-        salary: "KES 35,000 - 48,000/mo",
-        deadline: "14 December 2026",
-        education: "KCSE Certificate + Valid NTSA Driving License (Class BCE)",
-        experience: "3+ years accident-free institutional or utility vehicle driving",
-        requirements: [
-          "Valid PSV badge and mechanical fault-detection knowledge",
-          "Clean Certificate of Good Conduct from DCI",
-          "Ability to maintain accurate daily vehicle work-tickets"
-        ],
-        applyUrl: "https://www.omwasco.co.ke",
-        applyEmail: "info@omwasco.co.ke",
-        applyProcedure: "1. Submit your CV, NTSA license copy, and Good Conduct certificate to info@omwasco.co.ke or deliver to OMWASCO Head Office, Othaya.",
-        benefits: "Medical cover, pension scheme, statutory benefits.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 86,
-        title: "Waste & Commercial Truck Drivers (4 Posts)",
-        location: "Nairobi (Corporate Staffing Services Client)",
-        salary: "KES 38,000 - 50,000/mo",
-        deadline: "15 December 2026",
-        education: "KCSE Certificate + Valid NTSA Class BCE / Heavy Commercial License",
-        experience: "3+ years driving tippers, compactors, or commercial trucks within Nairobi",
-        requirements: [
-          "Valid PSV badge and clean accident-free NTSA record",
-          "Clean DCI Certificate of Good Conduct",
-          "Familiarity with Nairobi industrial routes and safety compliance"
-        ],
-        applyUrl: "https://www.corporatestaffing.co.ke/jobs",
-        applyEmail: "",
-        applyProcedure: "1. Visit Corporate Staffing Services job portal (corporatestaffing.co.ke/jobs). 2. Search 'Truck Driver' and apply online.",
-        benefits: "Medical insurance, overtime pay, NSSF/SHIF.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 87,
-        title: "Executive Corporate & Embassy Chauffeur Drivers (3 Posts)",
-        location: "Westlands & Gigiri, Nairobi",
-        salary: "KES 45,000 - 65,000/mo",
-        deadline: "18 December 2026",
-        education: "KCSE Certificate + Defensive Driving Certificate (AA Kenya)",
-        experience: "4+ years driving diplomatic, NGO, or corporate executives in Nairobi",
-        requirements: [
-          "Valid NTSA Class B/BCE license and clean PSV badge",
-          "Fluent English, smart grooming, and strict confidentiality",
-          "Clean DCI Certificate of Good Conduct (issued within 6 months)"
-        ],
-        applyUrl: "",
-        applyEmail: "fleet.recruit@diplomaticlogistics.co.ke",
-        applyProcedure: "1. Email your CV, AA Defensive Driving certificate, NTSA license, and Good Conduct to fleet.recruit@diplomaticlogistics.co.ke.",
-        benefits: "Overtime allowances, medical cover, uniform provided.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
         id: 88,
         title: "Private Family Drivers - Gulf Placement (20 Posts)",
         location: "Riyadh, Jeddah & Dubai (Saudi Arabia & UAE - Abroad)",
@@ -1271,26 +1164,6 @@
         applyProcedure: "1. Prepare your passport bio-page, Kenyan driving license, and full-length photo. 2. Apply via the portal or contact our NEA-vetted overseas desk on WhatsApp.",
         benefits: "Free Gulf employment visa, air ticket, private accommodation, meals/allowance provided.",
         category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 89,
-        title: "Professional Live-In Nannies & Childminders (6 Posts)",
-        location: "Karen, Runda & Lavington, Nairobi",
-        salary: "KES 25,000 - 38,000/mo (All-Inclusive)",
-        deadline: "16 December 2026",
-        education: "KCSE Certificate + Pediatric First Aid / Early Childhood Certificate (Added Advantage)",
-        experience: "2+ years verifiable nanny experience with newborn/toddler care in expat or Kenyan homes",
-        requirements: [
-          "Clean Certificate of Good Conduct from DCI (Mandatory)",
-          "Two verifiable referee phone numbers from previous employers",
-          "Warm, patient, hygienic, and fluent in English & Swahili"
-        ],
-        applyUrl: "",
-        applyEmail: "placements@nairobinannies.co.ke",
-        applyProcedure: "1. Email your CV, National ID copy, DCI Good Conduct, and 2 employer references to placements@nairobinannies.co.ke.",
-        benefits: "Private live-in DSQ accommodation, all meals, Sunday off-days, annual leave.",
-        category: "Nanny / Caregiver / Nursing",
         active: true
       },
       {
@@ -1314,227 +1187,6 @@
         active: true
       },
       {
-        id: 91,
-        title: "Ministry of Labour Overseas Recruitment Drive (Nannies, Caregivers & Drivers)",
-        location: "KICC Nairobi & Nationwide (Germany, Belgium, Qatar, UAE & Saudi - Abroad)",
-        salary: "KES 75,000 - 280,000/mo (Country Dependent)",
-        deadline: "12 December 2026",
-        education: "KCSE Certificate / Caregiving / Nursing / Driving Credentials",
-        experience: "Entry level to 2+ years depending on destination country",
-        requirements: [
-          "Valid Kenyan Passport (or eCitizen passport biometrics waiting slip)",
-          "Academic/trade certificates and clean DCI Certificate of Good Conduct",
-          "Attend NEA-approved agency vetting sessions (KICC Dec 2–5 & regional follow-ups)"
-        ],
-        applyUrl: "https://neaims.go.ke",
-        applyEmail: "",
-        applyProcedure: "1. Register your profile on the official National Employment Authority portal (neaims.go.ke). 2. Carry original certificates and passport to the designated Ministry of Labour recruitment venue.",
-        benefits: "Government-vetted overseas contracts, regulated recruitment terms, medical & visa processing.",
-        category: "Nanny / Caregiver / Nursing",
-        active: true
-      },
-      {
-        id: 92,
-        title: "Home-Based Elderly & Dementia Caregivers (8 Posts)",
-        location: "Nairobi & Mombasa (Homecare Kenya)",
-        salary: "KES 32,000 - 48,000/mo",
-        deadline: "18 December 2026",
-        education: "Certificate in Health Care Assistant (HCA) / Caregiving / Nursing",
-        experience: "1+ year bedside patient mobility, medication reminders, and elderly companionship",
-        requirements: [
-          "Basic Life Support (BLS) and First Aid training",
-          "Clean DCI Certificate of Good Conduct",
-          "Compassionate, patient, and reliable"
-        ],
-        applyUrl: "",
-        applyEmail: "care@homecarekenya.co.ke",
-        applyProcedure: "1. Send your CV, Caregiving certificate, and Good Conduct to care@homecarekenya.co.ke indicating Nairobi or Mombasa.",
-        benefits: "Transport allowance, flexible day/night shifts, medical cover.",
-        category: "Nanny / Caregiver / Nursing",
-        active: true
-      },
-      {
-        id: 93,
-        title: "Senior Real Estate Sales Executive & Marketing Manager",
-        location: "Nairobi (Vellmont Advisory / NestVest)",
-        salary: "KES 150,000 - 300,000/mo",
-        deadline: "15 December 2026",
-        education: "Bachelor's Degree in Marketing, Real Estate, or Business",
-        experience: "3+ years closing residential/investment property sales or digital real estate marketing",
-        requirements: [
-          "Proven track record in Nairobi high-value property sales",
-          "Strong client portfolio and negotiation skills",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.myjobmag.co.ke",
-        applyEmail: "careers@vellmontadvisory.co.ke",
-        applyProcedure: "1. Email your CV and sales portfolio to careers@vellmontadvisory.co.ke.",
-        benefits: "High base salary plus closing commissions, medical insurance.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 94,
-        title: "Child Protection Officer & Assistant Psychosocial Counselor",
-        location: "Nairobi & Field Sites (Save the Children - NGO)",
-        salary: "NGO Remuneration Scale",
-        deadline: "14 December 2026",
-        education: "Bachelor's Degree in Social Work, Counseling Psychology, or Community Development",
-        experience: "2+ years implementing school-based child protection & psychosocial support programs",
-        requirements: [
-          "Registered counselor or social worker with clean police clearance",
-          "Commitment to Save the Children Child Safeguarding Policy",
-          "Fluent in English and Swahili"
-        ],
-        applyUrl: "https://www.savethechildren.net/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit Save the Children Global Careers portal. 2. Filter Country: 'Kenya' and submit your application online.",
-        benefits: "International medical insurance, pension, life cover.",
-        category: "Nanny / Caregiver / Nursing",
-        active: true
-      },
-      {
-        id: 95,
-        title: "IT Manager (Enterprise Systems & Strategy)",
-        location: "Nairobi (Stratostaff Client)",
-        salary: "KES 180,000 - 250,000/mo",
-        deadline: "17 December 2026",
-        education: "Bachelor's or Master's Degree in Computer Science, IT, or Information Systems",
-        experience: "5+ years leading ICT infrastructure, cybersecurity, and ERP automation",
-        requirements: [
-          "Relevant certifications (CISM, ITIL, Microsoft/AWS Cloud)",
-          "Proven team leadership and vendor SLA management",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.stratostaff.co.ke/jobs",
-        applyEmail: "",
-        applyProcedure: "1. Open Stratostaff Careers portal (stratostaff.co.ke/jobs) and apply for 'IT Manager'.",
-        benefits: "Comprehensive medical scheme, pension, executive allowances.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 96,
-        title: "Non-Revenue Water Technicians & Customer Relations Assistants",
-        location: "Nyeri County (Othaya-Mukurweini Water & Sanitation PLC)",
-        salary: "KES 38,000 - 55,000/mo",
-        deadline: "14 December 2026",
-        education: "Diploma in Water/Civil Engineering (for Technicians) or Diploma in PR/Business (for Customer Care)",
-        experience: "2+ years in water leak detection, meter auditing, or utility customer service",
-        requirements: [
-          "Clean Chapter Six clearances and academic transcripts",
-          "Strong field troubleshooting or frontline customer service skills",
-          "Willingness to work in Othaya/Mukurweini"
-        ],
-        applyUrl: "https://www.omwasco.co.ke",
-        applyEmail: "info@omwasco.co.ke",
-        applyProcedure: "1. Submit your CV and copies of certificates to info@omwasco.co.ke before 14 December 2026.",
-        benefits: "Medical cover, pension scheme, field allowances.",
-        category: "Construction / Electrical / Plumbing",
-        active: true
-      },
-      {
-        id: 97,
-        title: "Environment, Health & Safety (EHS) Coordinator",
-        location: "Nakuru & Nairobi (Reeds Africa Consult Client)",
-        salary: "KES 75,000 - 110,000/mo",
-        deadline: "11 December 2026",
-        education: "Degree/Diploma in Occupational Health & Safety + NEBOSH / DOSHS Registration",
-        experience: "3+ years conducting factory safety audits, fire drills, and OSHA compliance",
-        requirements: [
-          "Registered Safety & Health Advisor with DOSHS",
-          "Strong incident investigation and PPE compliance enforcement",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.reedsafricaconsult.com",
-        applyEmail: "recruitment@reedsafricaconsult.com",
-        applyProcedure: "1. Send your CV and NEBOSH/DOSHS certificates to recruitment@reedsafricaconsult.com.",
-        benefits: "Medical insurance, pension, travel allowances.",
-        category: "Machine Operator / Manufacturing",
-        active: true
-      },
-      {
-        id: 98,
-        title: "Medical Laboratory Technologist",
-        location: "Nairobi (Accurex Healthcare Client)",
-        salary: "KES 50,000 - 70,000/mo",
-        deadline: "14 December 2026",
-        education: "Diploma or BSc in Medical Laboratory Sciences + Valid KMLTTB License",
-        experience: "2+ years running hematology, biochemistry, and microbiology diagnostic analyzers",
-        requirements: [
-          "Valid KMLTTB practicing license and registration certificate",
-          "High accuracy in quality control and patient sample handling",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.accurex.co.ke/jobs",
-        applyEmail: "recruitment@accurex.co.ke",
-        applyProcedure: "1. Email your CV and valid KMLTTB license to recruitment@accurex.co.ke.",
-        benefits: "Hospital medical cover, shift allowances, statutory benefits.",
-        category: "Nanny / Caregiver / Nursing",
-        active: true
-      },
-      {
-        id: 99,
-        title: "Trade Finance & Green Finance Relationship Officers",
-        location: "Nairobi (Consolidated Bank of Kenya)",
-        salary: "Banking Officer Scale",
-        deadline: "15 December 2026",
-        education: "Bachelor's Degree in Commerce, Finance, Economics, or Banking",
-        experience: "3+ years in commercial banking trade finance (LCs/Guarantees) or SME green lending",
-        requirements: [
-          "Clean CRB clearance and DCI Certificate of Good Conduct",
-          "Proven track record growing corporate/SME banking portfolios",
-          "AKIB qualification is an added advantage"
-        ],
-        applyUrl: "https://www.consolidated-bank.com/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit Consolidated Bank of Kenya Careers portal and submit your online application.",
-        benefits: "Staff banking loan rates, comprehensive medical scheme, pension.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 100,
-        title: "Refurb Operations Lead - Electric Mobility",
-        location: "Nairobi (M-KOPA Solar)",
-        salary: "Competitive Tech/Operations Scale",
-        deadline: "18 December 2026",
-        education: "Diploma or Degree in Operations, Supply Chain, or Automotive/Electrical Engineering",
-        experience: "3+ years managing fleet/e-motorbike refurbishment, spare parts, and OEM vendor SLAs",
-        requirements: [
-          "Strong Excel data tracking and warehouse/workshop turnaround supervision",
-          "Experience in e-mobility, solar asset recovery, or automotive operations",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.m-kopa.com/careers",
-        applyEmail: "",
-        applyProcedure: "1. Open M-KOPA Careers page (m-kopa.com/careers). 2. Filter Location: 'Kenya' and apply online.",
-        benefits: "Comprehensive medical insurance, pension, performance bonus.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 63,
-        title: "Warehouse Coordinator (Internal Vacancy - Kenpoly Employees Only)",
-        location: "Nairobi (Kenpoly Manufacturers Limited - Manufacturing Plant)",
-        salary: "Competitive Manufacturing Scale",
-        deadline: "03 December 2026",
-        education: "Diploma or Bachelor's Degree in Supply Chain Management, Logistics, Procurement or related field",
-        experience: "At least 2 years' experience in warehouse operations, preferably in a manufacturing environment",
-        requirements: [
-          "STRICTLY INTERNAL: Open only to current employees of Kenpoly Manufacturers Limited",
-          "Coordinate receipt, weighing, labelling, storage, and issuance of raw materials, masterbatch, and finished goods",
-          "Strong knowledge of inventory management, cycle counts, stock reconciliation, and ERP systems",
-          "Proficiency in MS Excel, warehouse documentation, and PPE safety compliance"
-        ],
-        applyUrl: "https://www.kenpoly.com",
-        applyEmail: "jobs@kenpoly.com",
-        applyProcedure: "1. Eligible current Kenpoly employees should prepare an updated CV and application letter. 2. Email both documents to jobs@kenpoly.com using the exact subject line: \"Warehouse Coordinator - Internal\".",
-        benefits: "Career-growth progression into a warehouse coordination leadership role within a safety-first manufacturing plant.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
         id: 57,
         title: "Remote Microtasker & AI Data Contributor (Clickworker)",
         location: "Kenya (100% Remote / Work From Home)",
@@ -1544,13 +1196,13 @@
         experience: "Entry level — ideal for students, freelancers, and side-income earners",
         requirements: [
           "Reliable internet connection with a laptop, desktop, or smartphone",
-          "Pass free platform onboarding & UHRS (Universal Human Relevance System) assessments",
-          "Verified PayPal or Payoneer account for weekly payouts (minimum payout €5)"
+          "Pass free platform onboarding & UHRS assessments",
+          "Verified PayPal or Payoneer account for weekly payouts"
         ],
         applyUrl: "https://www.clickworker.com/clickworker/",
         applyEmail: "",
-        applyProcedure: "1. Register a free freelancer account at clickworker.com. 2. Complete your profile and language assessments to unlock UHRS AI training, web research, and survey tasks. 3. Withdraw earnings weekly via PayPal or Payoneer.",
-        benefits: "Flexible self-paced schedule, no minimum hours, weekly international USD/EUR payouts.",
+        applyProcedure: "1. Register a free freelancer account at clickworker.com. 2. Complete your profile and language assessments to unlock UHRS AI training tasks.",
+        benefits: "Flexible self-paced schedule, weekly international USD/EUR payouts.",
         category: "Administration / Reception / Cashier",
         active: true
       },
@@ -1560,17 +1212,17 @@
         location: "Kenya (100% Remote / Flexible Schedule)",
         salary: "Task & Project-Based USD Rates",
         deadline: "Rolling / Open Enrollment",
-        education: "KCSE Certificate / College or University Diploma/Degree (for AI Tutor tracks)",
+        education: "KCSE Certificate / College or University Diploma/Degree",
         experience: "Entry level for microtasks; strong English writing for AI Tutor roles",
         requirements: [
-          "Strong reading comprehension and attention to detail in English (or Swahili localization)",
+          "Strong reading comprehension and attention to detail",
           "Pass free task qualification tests inside the Toloka dashboard",
-          "Valid Payoneer or supported digital wallet for withdrawals"
+          "Valid Payoneer or supported digital wallet"
         ],
         applyUrl: "https://toloka.ai/careers",
         applyEmail: "",
-        applyProcedure: "1. Sign up as a contributor on Toloka or Mindrift (Toloka's AI Tutor platform). 2. Complete the free training modules and pass the qualification test. 3. Select available image labeling, search evaluation, or LLM text-rating tasks.",
-        benefits: "Work anytime from anywhere in Kenya, instant task balance tracking, global AI project experience.",
+        applyProcedure: "1. Sign up as a contributor on Toloka or Mindrift. 2. Complete the free training modules and pass the qualification test.",
+        benefits: "Work anytime from anywhere in Kenya, global AI project experience.",
         category: "Administration / Reception / Cashier",
         active: true
       },
@@ -1580,17 +1232,17 @@
         location: "Kenya (100% Remote / Independent Contractor)",
         salary: "KES 1,900 - 5,000/hr ($15 - $40+/hr)",
         deadline: "Rolling / Open Enrollment",
-        education: "Associate Degree, Bachelor's, or Master's in English, Coding, Math, Law, or Science",
+        education: "Associate, Bachelor's, or Master's in English, Coding, Math, Law, or Science",
         experience: "Strong analytical writing, fact-checking, or subject-matter expertise",
         requirements: [
-          "Valid Kenyan National ID or Passport for identity verification",
-          "Pass the online English reasoning or specialist domain assessment (no AI assistance allowed)",
+          "Valid Kenyan National ID or Passport",
+          "Pass the online English reasoning or specialist domain assessment",
           "PayPal or AirTM account for weekly Tuesday payouts"
         ],
         applyUrl: "https://outlier.ai",
         applyEmail: "",
-        applyProcedure: "1. Create an account on outlier.ai using your real details and LinkedIn/CV. 2. Select your specialty (Generalist Writing, Coding, Math, or Kiswahili). 3. Complete the onboarding assessment to get matched to active LLM training projects.",
-        benefits: "Top-tier USD hourly rates paid weekly, flexible remote hours, work on frontier AI models.",
+        applyProcedure: "1. Create an account on outlier.ai using your real details and CV. 2. Complete the onboarding assessment to get matched to active LLM training projects.",
+        benefits: "Top-tier USD hourly rates paid weekly, flexible remote hours.",
         category: "Administration / Reception / Cashier",
         active: true
       },
@@ -1603,1059 +1255,15 @@
         education: "KCSE Certificate / Diploma / University Degree",
         experience: "Active daily internet user familiar with Kenyan & global search trends",
         requirements: [
-          "Residing in Kenya with strong written English and Swahili cultural awareness",
+          "Residing in Kenya with strong written English and Swahili awareness",
           "Pass the open-book Search Quality Rater guidelines exam",
-          "Commitment of 10–20 flexible hours per week via PayPal or bank transfer"
+          "Commitment of 10–20 flexible hours per week"
         ],
         applyUrl: "https://www.telusdigital.com/careers",
         applyEmail: "",
-        applyProcedure: "1. Visit TELUS Digital AI Community careers portal. 2. Filter Location: 'Kenya' and select 'Online Data Analyst / Internet Assessor'. 3. Study the provided PDF guidelines and pass the qualification exam.",
-        benefits: "Consistent long-term part-time USD income, flexible schedule around studies or day job.",
+        applyProcedure: "1. Visit TELUS Digital AI Community careers portal. 2. Filter Location: 'Kenya' and select 'Online Data Analyst'.",
+        benefits: "Consistent long-term part-time USD income.",
         category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 61,
-        title: "Remote AI Data Annotator & Transcription Contributor (Appen)",
-        location: "Kenya (100% Remote / Freelance)",
-        salary: "KES 1,000 - 1,900/hr ($8 - $15/hr)",
-        deadline: "Rolling / Open Enrollment",
-        education: "KCSE Certificate / Diploma / Degree",
-        experience: "Entry level — audio transcription, social media evaluation, or data collection",
-        requirements: [
-          "Laptop/PC with updated browser and quiet workspace for audio tasks",
-          "Payoneer account for monthly/bi-weekly USD payouts",
-          "Ability to follow strict project annotation guidelines"
-        ],
-        applyUrl: "https://crowdgen.com",
-        applyEmail: "",
-        applyProcedure: "1. Register on CrowdGen by Appen (crowdgen.com) and select 'Kenya' as your country. 2. Complete your profile and apply to open Swahili/English transcription, search evaluation, and AI data projects.",
-        benefits: "Multi-week and multi-month projects, reliable Payoneer bank transfers to Kenyan banks (Equity/KCB/Co-op).",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 62,
-        title: "Remote AI Conversational Trainer & Coder (DataAnnotation.tech)",
-        location: "Kenya (100% Remote / Flexible)",
-        salary: "KES 2,500 - 5,000/hr ($20 - $40/hr)",
-        deadline: "Rolling / Open Enrollment",
-        education: "Strong analytical English writing or Programming background (Python, JS, SQL)",
-        experience: "Entry level (if you pass the starter assessment) or software engineering background",
-        requirements: [
-          "Exceptional critical thinking, logic, and clear analytical writing in English",
-          "Pass the rigorous starter assessment without using ChatGPT/AI tools",
-          "Verified PayPal account for fast payouts"
-        ],
-        applyUrl: "https://www.dataannotation.tech",
-        applyEmail: "",
-        applyProcedure: "1. Sign up at dataannotation.tech and take the Starter Assessment carefully in a quiet room. 2. Once approved, access unlimited conversational AI evaluation, creative writing, and coding tasks on your dashboard.",
-        benefits: "High USD hourly pay starting at $20/hr, zero fixed shifts, fast PayPal withdrawals.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 51,
-        title: "General Manager - SHOFCO SACCO",
-        location: "Nairobi (Shining Hope for Communities - NGO / SACCO)",
-        salary: "Executive SACCO Scale + Benefits",
-        deadline: "11 December 2026",
-        education: "Bachelor's Degree in Business, Finance or Economics + CPA(K) / ACCA / CPS",
-        experience: "Minimum 10 years financial/cooperative experience with 5+ years in senior management",
-        requirements: [
-          "Active member in good standing of ICPAK, IHRM, or ICPSK",
-          "Deep knowledge of SASRA / Kenyan SACCO regulatory and banking systems",
-          "Proven track record in cooperative growth, board governance, and digital transformation"
-        ],
-        applyUrl: "https://www.shofco.org/careers",
-        applyEmail: "recruitment@shofco.org",
-        applyProcedure: "1. Email your CV and a detailed cover letter (max 2 pages) to recruitment@shofco.org with 'SACCO General Manager' in the subject line before 11 December 2026.",
-        benefits: "Comprehensive medical scheme, executive pension, leadership allowances.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 52,
-        title: "Analytics Manager (Data & Organizational Intelligence)",
-        location: "Nairobi (SHOFCO - NGO)",
-        salary: "NGO Management Remuneration",
-        deadline: "08 December 2026",
-        education: "Bachelor's or Master's Degree in Statistics, Data Science, Computer Science, or Economics",
-        experience: "4+ years owning enterprise data pipelines, BI dashboards, and decision analytics",
-        requirements: [
-          "Proficiency in SQL, Python/R, PowerBI/Tableau, and modern data warehousing",
-          "Ability to translate large community program datasets into executive insights",
-          "Clean police Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.shofco.org/careers",
-        applyEmail: "recruitment@shofco.org",
-        applyProcedure: "1. Send your CV and cover letter to recruitment@shofco.org quoting 'Analytics Manager' in the email subject line before 8 December 2026.",
-        benefits: "Comprehensive medical cover, pension, professional development stipend.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 53,
-        title: "Regional Security Risk Analyst (East Africa)",
-        location: "Nairobi (Aga Khan Foundation - NGO)",
-        salary: "Competitive INGO Scale",
-        deadline: "11 December 2026",
-        education: "Bachelor's Degree in Security Studies, International Relations, Criminology, Law, or Data Analysis",
-        experience: "3–5 years in regional security risk monitoring, geopolitical intelligence, and reporting",
-        requirements: [
-          "Strong analytical skills covering East African security and humanitarian operating dynamics",
-          "Proficiency in GIS mapping, OSINT tools, and concise executive risk briefings",
-          "Fluency in English and Swahili"
-        ],
-        applyUrl: "https://krb-xjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=30025&siteid=5750",
-        applyEmail: "",
-        applyProcedure: "1. Visit the Aga Khan Development Network (AKDN) Career Centre portal above. 2. Search 'Regional Risk Analyst - Nairobi' and submit your online application before 11 December 2026.",
-        benefits: "Aga Khan Health Services medical insurance, pension, regional travel cover.",
-        category: "Security Guard / Watchman",
-        active: true
-      },
-      {
-        id: 54,
-        title: "National Project Coordinator - NOA (UN Agency)",
-        location: "Nairobi (International Labour Organization - ILO / UN)",
-        salary: "UN NOA Scale (Approx. KES 490,000/mo Net)",
-        deadline: "09 December 2026",
-        education: "First-level University Degree in Economics, Social Sciences, Law, or Project Management",
-        experience: "2+ years managing donor-funded labour, youth employment, or development projects",
-        requirements: [
-          "Kenyan national eligible for UN National Officer (NOA) recruitment",
-          "Strong coordination skills with government ministries, employers, and workers' unions",
-          "Excellent drafting and reporting skills in English"
-        ],
-        applyUrl: "https://jobs.ilo.org",
-        applyEmail: "",
-        applyProcedure: "1. Log on to ILO Jobs portal (jobs.ilo.org). 2. Search Vacancy ID 13947 ('National Project Coordinator - Nairobi'). 3. Complete your online UN profile before 9 December 2026.",
-        benefits: "UN Joint Staff Pension Fund, comprehensive UN medical insurance, dependency & leave benefits.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 55,
-        title: "25 Public Sector Vacancies: Credit, Accounts, Admin & Drivers",
-        location: "Nairobi & Regional Branches (Kenya Industrial Estates - KIE Government)",
-        salary: "Parastatal Grade Scale",
-        deadline: "09 December 2026",
-        education: "KCSE (for Drivers) / Diploma / Bachelor's Degree in Business, Finance, Audit, Law, or HR",
-        experience: "Entry level to 5+ years across 25 open positions (including Driver III & Customer Care)",
-        requirements: [
-          "Mandatory: Download and fill the official KIE Bio-Data Form from their website",
-          "Chapter Six compliance documents (KRA, DCI Good Conduct, EACC, HELB, CRB)",
-          "Submit before 5:00 PM EAT on 9 December 2026"
-        ],
-        applyUrl: "https://kenyaindustrialestates.go.ke/careers/",
-        applyEmail: "",
-        applyProcedure: "1. Visit kenyaindustrialestates.go.ke/careers/. 2. Download the KIE Bio-Data Form, complete it, and upload alongside your CV and academic certificates on the portal.",
-        benefits: "Comprehensive parastatal medical cover, pension scheme, commuter and house allowances.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 56,
-        title: "Youth Mental Health & School Fellows (T1 2027 Cohort)",
-        location: "Nairobi, Kiambu, Nakuru, Kisumu, Kilifi & Murang'a (Shamiri Institute - NGO)",
-        salary: "Monthly Fellow Stipend + Transport",
-        deadline: "15 December 2026",
-        education: "KCSE Certificate / College or University Student / Recent Graduate",
-        experience: "Entry level — passionate youth aged 18–24 with strong leadership and facilitation skills",
-        requirements: [
-          "Must reside near the selected county hub (Thika, Kikuyu, Nairobi, Nakuru, Kisumu, Kilifi, or Murang'a)",
-          "Fluent in English and Swahili with ability to mentor high school students",
-          "Clean Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.shamiri.institute/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit Shamiri Institute Careers page. 2. Select your county hub ('T1 2027 Fellow Application') and complete the online assessment.",
-        benefits: "Paid training, monthly stipend, leadership certification, networking with global researchers.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 1,
-        title: "Secondary & Primary School Teachers (7,720 Posts Nationwide)",
-        location: "All 47 Counties (Teachers Service Commission - TSC)",
-        salary: "TSC Permanent & Pensionable Scale",
-        deadline: "18 December 2026",
-        education: "P1 Certificate / Diploma in Education / B.Ed Degree",
-        experience: "Registered teacher with valid TSC registration number",
-        requirements: [
-          "Kenyan citizen with valid TSC Certificate of Registration",
-          "5,609 Primary, 25 Junior School, and 2,086 Secondary posts available",
-          "Original academic & professional certificates ready for county verification",
-          "Multiple submissions lead to automatic disqualification"
-        ],
-        applyUrl: "https://teachersonline.tsc.go.ke",
-        applyEmail: "",
-        applyProcedure: "1. Visit the official TSC online recruitment portal above. 2. Log in with your ID & TSC number. 3. Select your preferred county/sub-county station and upload scanned certificates before midnight.",
-        benefits: "Permanent & pensionable terms, comprehensive teacher medical scheme, commuter & house allowances.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 2,
-        title: "Cadets, General Service Recruits & Tradesmen (2026 Intake)",
-        location: "Nationwide Recruitment Centers (Kenya Defence Forces - KDF)",
-        salary: "KDF Military Pay Scale",
-        deadline: "12 December 2026",
-        education: "KCSE Mean Grade D (Plain) for Recruits; B (Plain) for Cadets; Diploma/Degree for Specialists",
-        experience: "Entry level / Tradesmen & Artisans with NITA / TVET certifications",
-        requirements: [
-          "Kenyan citizen aged 18–26 years (up to 30 years for specialists/tradesmen)",
-          "Physically and medically fit; minimum height 5'3\" (Men), 5'0\" (Women)",
-          "Original National ID, KCSE certificates, and clean conduct record"
-        ],
-        applyUrl: "https://mod.go.ke",
-        applyEmail: "",
-        applyProcedure: "1. Check your sub-county recruitment date on the Ministry of Defence website. 2. Report to the designated sub-county recruitment center by 8:00 AM with original National ID, academic certificates, and sports attire.",
-        benefits: "Full military healthcare, housing, subsidized mess facilities, pension, and career progression.",
-        category: "Security Guard / Watchman",
-        active: true
-      },
-      {
-        id: 3,
-        title: "Compliance Officers, Legal Counsel & ICT Officers (35 Posts)",
-        location: "Nairobi (Public Procurement Regulatory Authority - PPRA)",
-        salary: "Parastatal Grade PPRA 5 to PPRA 12",
-        deadline: "10 December 2026",
-        education: "Diploma or Bachelor's Degree in Law, Procurement, ICT, Accounting, or HR",
-        experience: "1–6 years depending on grade (includes Driver III & Office Assistant III)",
-        requirements: [
-          "21 job cadres open across Compliance, Legal, ICT, Audit, Accounts, and Driving",
-          "Chapter Six compliance documents (EACC, DCI Good Conduct, KRA, CRB)",
-          "Incomplete online applications will not be considered"
-        ],
-        applyUrl: "https://erp.ppra.go.ke",
-        applyEmail: "",
-        applyProcedure: "1. Create an applicant profile on the PPRA ERP portal. 2. Fill in academic, employment, and Chapter Six details. 3. Submit online before 5:00 PM EAT on the deadline date.",
-        benefits: "Permanent and pensionable public service terms, medical cover, commuter allowance.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 4,
-        title: "Power Transmission Engineers, Technicians & Corporate Staff",
-        location: "Nairobi & Regional Grids (KETRACO - Government)",
-        salary: "Parastatal Scale",
-        deadline: "08 December 2026",
-        education: "Diploma or BSc in Electrical Engineering, Wayleaves, Finance, or ICT",
-        experience: "2–5 years in high-voltage power transmission, grid maintenance, or public administration",
-        requirements: [
-          "Engineers/Technicians registered with EBK or KETRB",
-          "Full Chapter Six constitutional integrity clearances",
-          "Willingness to deploy across national transmission substations"
-        ],
-        applyUrl: "https://www.ketraco.co.ke/careers",
-        applyEmail: "",
-        applyProcedure: "1. Open KETRACO Careers portal. 2. Download the detailed job specification PDF. 3. Upload your CV, cover letter, and scanned academic/practicing certificates online.",
-        benefits: "Parastatal medical scheme, pension, field and hardship allowances.",
-        category: "Construction / Electrical / Plumbing",
-        active: true
-      },
-      {
-        id: 5,
-        title: "Business Development, Credit & Regional Officers (KIE)",
-        location: "Nairobi & Regional Branches (Kenya Industrial Estates)",
-        salary: "Government Parastatal Scale",
-        deadline: "09 December 2026",
-        education: "Diploma or Degree in Business, Industrial Engineering, Finance, or Economics",
-        experience: "2+ years supporting SME enterprise development or industrial incubation",
-        requirements: [
-          "Chapter Six clearance certificates (DCI, KRA, EACC, HELB, CRB)",
-          "Strong analytical skills for SME project appraisal",
-          "Completed application documents must reach KIE offices by 5:00 PM Dec 9"
-        ],
-        applyUrl: "https://www.kie.co.ke",
-        applyEmail: "hr@kie.co.ke",
-        applyProcedure: "1. Download the KIE Job Application Form from kie.co.ke. 2. Attach CV, cover letter, and academic certificates. 3. Submit via email or hand-deliver to KIE Head Office, Likoni Road, Industrial Area.",
-        benefits: "Comprehensive medical cover, pension, industrial travel allowances.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 6,
-        title: "Senior Drivers & Transport Logistics Officers (4 Posts)",
-        location: "Nairobi (Digital Health Agency - DHA Government)",
-        salary: "Civil Service Scale / KES 45,000 - 65,000/mo",
-        deadline: "11 December 2026",
-        education: "KCSE Certificate & Valid NTSA Driving License (Class BCE)",
-        experience: "4+ years accident-free institutional or government fleet driving",
-        requirements: [
-          "Valid PSV badge and defensive driving certificate",
-          "Clean Certificate of Good Conduct from DCI",
-          "Chapter Six constitutional clearance documents"
-        ],
-        applyUrl: "https://dha.go.ke/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit dha.go.ke/careers. 2. Select 'Senior Driver / Transport Officer'. 3. Upload your NTSA license copy, Good Conduct, CV, and KCSE certificate.",
-        benefits: "Civil service inpatient/outpatient medical cover, pension scheme, commuter allowance.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 7,
-        title: "ICT Officers & Digital Health Assistants (6 Posts)",
-        location: "Nairobi (Digital Health Agency - DHA Government)",
-        salary: "KES 65,000 - 95,000/mo",
-        deadline: "11 December 2026",
-        education: "Bachelor's Degree in Computer Science, IT, BBIT, or Health Informatics",
-        experience: "2+ years managing enterprise health databases, APIs, or technical support",
-        requirements: [
-          "Proficiency in SQL databases, network security, and user support",
-          "Valid CRB clearance and Chapter Six compliance certificates",
-          "Ready for nationwide health facility rollouts"
-        ],
-        applyUrl: "https://dha.go.ke/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit dha.go.ke/careers. 2. Complete the online civil service application form and attach your BSc degree, CV, and ID.",
-        benefits: "Government pension scheme, medical cover, field per diems.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 8,
-        title: "Manager, Construction Information Management Systems",
-        location: "Nairobi (National Construction Authority - NCA Government)",
-        salary: "KES 140,000 - 200,000/mo",
-        deadline: "15 December 2026",
-        education: "Bachelor's Degree in Computer Science, Software Engineering, or Civil Informatics",
-        experience: "5+ years managing national databases, contractor portals, or enterprise ERPs",
-        requirements: [
-          "Proven leadership in database security, compliance audits, and software lifecycle",
-          "Full Chapter Six constitutional clearances (KRA, DCI, EACC)",
-          "High analytical and project management acumen"
-        ],
-        applyUrl: "https://nca.go.ke/careers",
-        applyEmail: "",
-        applyProcedure: "1. Log onto the NCA online recruitment portal. 2. Submit your detailed CV, academic transcripts, and Chapter Six compliance documents.",
-        benefits: "Parastatal executive medical cover, car allowance, gratuity/pension.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 9,
-        title: "Customer Care & Supply Chain Officers (IRA Parastatal)",
-        location: "Nairobi (Insurance Regulatory Authority - IRA)",
-        salary: "KES 60,000 - 120,000/mo",
-        deadline: "14 December 2026",
-        education: "Diploma or Bachelor's Degree in Public Relations, Customer Care, or Procurement",
-        experience: "2–3 years in public sector procurement (IFMIS) or corporate customer service",
-        requirements: [
-          "Procurement applicants must be registered members of KISM",
-          "Valid Certificate of Good Conduct and tax compliance",
-          "Strong written and oral communication skills"
-        ],
-        applyUrl: "https://www.ira.go.ke/careers",
-        applyEmail: "",
-        applyProcedure: "1. Access the IRA Recruitment Portal via ira.go.ke. 2. Register an account and submit your application before 5:00 PM.",
-        benefits: "Full medical cover, pension, leave allowances.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 10,
-        title: "UN Communication & Social Media Intern",
-        location: "Nairobi (United Nations Office at Nairobi - UNON)",
-        salary: "UN Internship Stipend Scale",
-        deadline: "16 December 2026",
-        education: "Enrolled in final year or recent graduate in Journalism, Media, or Communications",
-        experience: "Portfolio in digital storytelling, graphic design, or social media management",
-        requirements: [
-          "Fluency in English (knowledge of another UN official language is an advantage)",
-          "Proficiency in Adobe Creative Suite / Canva and video editing",
-          "Strong organizational and multicultural teamwork skills"
-        ],
-        applyUrl: "https://careers.un.org",
-        applyEmail: "",
-        applyProcedure: "1. Visit UN Careers (Inspira) at careers.un.org. 2. Search Duty Station: 'Nairobi'. 3. Complete your PHP (Personal History Profile) and apply.",
-        benefits: "International diplomatic environment experience at UN Gigiri complex, monthly stipend.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 11,
-        title: "County Technical & Agricultural Officers (Kwale CPSB)",
-        location: "Kwale County (County Government of Kwale)",
-        salary: "County Public Service Job Group H & K",
-        deadline: "18 December 2026",
-        education: "Diploma or Degree in Agriculture, Irrigation Engineering, or Vocational Trades",
-        experience: "Entry level to 2 years in field extension or TVET vocational instruction",
-        requirements: [
-          "Roles include Assistant Agriculture Officer, Irrigation Technologist & TVET Instructors",
-          "Valid Chapter Six clearances and academic transcripts",
-          "Permanent and pensionable county terms"
-        ],
-        applyUrl: "https://kwalecountygov.com",
-        applyEmail: "",
-        applyProcedure: "1. Download the Kwale County Public Service Board application form. 2. Attach copies of ID, academic certificates, and clearances. 3. Submit via the county portal or Kwale CPSB offices.",
-        benefits: "County medical scheme, pension, house and commuter allowances.",
-        category: "General Work / Factory",
-        active: true
-      },
-      {
-        id: 12,
-        title: "Program Support Assistant (Procurement & Logistics)",
-        location: "Nairobi (Save the Children International - NGO)",
-        salary: "NGO Scale / KES 75,000 - 105,000/mo",
-        deadline: "14 December 2026",
-        education: "Diploma or Bachelor's Degree in Supply Chain, Procurement, or Business Admin",
-        experience: "2+ years supporting NGO field office procurement, fleet, and asset management",
-        requirements: [
-          "Experience in donor-compliant purchasing (USAID/ECHO/UN rules)",
-          "Commitment to Save the Children Child Safeguarding Policy",
-          "Clean police Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.savethechildren.net/careers",
-        applyEmail: "",
-        applyProcedure: "1. Go to Save the Children Global Careers portal. 2. Filter location by 'Kenya'. 3. Upload your tailored NGO CV and cover letter.",
-        benefits: "International medical insurance, pension, life cover, annual leave.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 13,
-        title: "MERL & AAP Specialist / Strategic Finance Lead",
-        location: "Nairobi (Plan International - NGO)",
-        salary: "Competitive INGO Scale",
-        deadline: "17 December 2026",
-        education: "Bachelor's or Master's Degree in Monitoring & Evaluation, Statistics, or Finance (CPA/ACCA)",
-        experience: "4+ years leading humanitarian M&E frameworks or multi-donor financial grants",
-        requirements: [
-          "Expertise in Accountability to Affected Populations (AAP) and quantitative data tools",
-          "Strong financial grant compliance and donor reporting background",
-          "Willingness to travel to field project sites"
-        ],
-        applyUrl: "https://jobs.plan-international.org",
-        applyEmail: "",
-        applyProcedure: "1. Open Plan International Jobs portal. 2. Search 'Kenya' and select the role. 3. Submit your online profile and CV.",
-        benefits: "Comprehensive international healthcare, pension, hybrid work options.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 14,
-        title: "Technology & Human Rights Campaign Officer / Intern",
-        location: "Nairobi (Amnesty International Kenya - NGO)",
-        salary: "NGO Remuneration / Paid Internship",
-        deadline: "16 December 2026",
-        education: "Degree in Law, Digital Policy, Communications, or Social Sciences",
-        experience: "2+ years in digital rights advocacy, policy research, or civic campaigning",
-        requirements: [
-          "Passion for human rights, data privacy, and digital governance in Kenya",
-          "Strong research, policy brief writing, and coalition-building skills",
-          "Available for full-time engagement in Nairobi"
-        ],
-        applyUrl: "https://www.amnestykenya.org/careers",
-        applyEmail: "recruitment@amnestykenya.org",
-        applyProcedure: "1. Send your CV (max 3 pages) and a 1-page cover letter explaining your human rights advocacy experience to the recruitment email above.",
-        benefits: "Medical cover, pension, global human rights training network.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 15,
-        title: "Field Administrative Officer (Humanitarian Operations)",
-        location: "Kakuma, Turkana County (Center for Victims of Torture - NGO)",
-        salary: "NGO Field Scale + Hardship Allowance",
-        deadline: "15 December 2026",
-        education: "Diploma or Degree in Business Administration, Finance, or Operations",
-        experience: "3+ years managing field office logistics, petty cash, fleet, and procurement",
-        requirements: [
-          "Experience working in refugee camp or donor-funded humanitarian environments",
-          "High proficiency in Excel, inventory registers, and vehicle logbook audits",
-          "Kenyan citizen with clean police clearance"
-        ],
-        applyUrl: "https://www.cvt.org/careers",
-        applyEmail: "",
-        applyProcedure: "1. Combine your cover letter and CV into a SINGLE PDF file. 2. Apply via the CVT Careers portal / ReliefWeb listing.",
-        benefits: "Rest & Recuperation (R&R) cycles, field accommodation/allowance, medical evacuation cover.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 16,
-        title: "Field Driver & Nutrition Officer (2 Posts)",
-        location: "Kakuma / Turkana (IsraAID Kenya - NGO)",
-        salary: "NGO Scale / KES 45,000 - 85,000/mo",
-        deadline: "14 December 2026",
-        education: "Driver: KCSE + Class BCE License; Nutrition: Diploma/BSc in Nutrition & Dietetics",
-        experience: "2+ years humanitarian field driving (4x4 off-road) or community nutrition programs",
-        requirements: [
-          "Nutrition Officer must be registered with KNDI",
-          "Driver must have clean 4x4 off-road experience and defensive driving certificate",
-          "Clean DCI Certificate of Good Conduct"
-        ],
-        applyUrl: "",
-        applyEmail: "kenyahr@israaid.org",
-        applyProcedure: "1. Email your CV, cover letter, and relevant license (NTSA or KNDI) to kenyahr@israaid.org with the job title as the email subject.",
-        benefits: "Comprehensive medical cover, hardship stipend, life insurance.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 17,
-        title: "Head of Logistics & Supply Chain",
-        location: "Nairobi (Médecins Sans Frontières - MSF NGO)",
-        salary: "Competitive INGO Scale",
-        deadline: "18 December 2026",
-        education: "Degree in Supply Chain, Logistics, Engineering, or Humanitarian Operations",
-        experience: "4+ years leading emergency medical supply chains, fleet, and cold-chain warehousing",
-        requirements: [
-          "Experience managing multi-site humanitarian logistics and customs clearance",
-          "Strong leadership over warehouse, transport, and biomedical maintenance teams",
-          "Fluent in English and Swahili"
-        ],
-        applyUrl: "https://www.msf.or.ke/work-with-us",
-        applyEmail: "",
-        applyProcedure: "1. Visit MSF East Africa recruitment page. 2. Select 'Head of Logistics' and complete the online application form.",
-        benefits: "International medical insurance, pension, emergency response training.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 18,
-        title: "Procurement Officer (Global Multi-Category Generalist)",
-        location: "Nairobi (International Rescue Committee - IRC NGO)",
-        salary: "KES 115,000 - 165,000/mo",
-        deadline: "30 December 2026",
-        education: "Bachelor's Degree in Procurement, Supply Chain, or Business Management",
-        experience: "3+ years managing donor-compliant procurement (USAID/FCDO/UN)",
-        requirements: [
-          "CIPS certification or KISM active membership",
-          "Experience in strategic vendor sourcing, tender evaluation, and ERP systems",
-          "High ethical standards and zero tolerance for fraud"
-        ],
-        applyUrl: "https://careers.rescue.org",
-        applyEmail: "",
-        applyProcedure: "1. Open IRC Careers portal at careers.rescue.org. 2. Search Location: 'Nairobi, Kenya'. 3. Upload your resume and apply.",
-        benefits: "Comprehensive medical insurance, pension, hybrid work flexibility.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 19,
-        title: "Temporary Administrative Assistant",
-        location: "Nairobi (CBM Christian Blind Mission - NGO)",
-        salary: "KES 55,000 - 75,000/mo",
-        deadline: "15 December 2026",
-        education: "Diploma or Degree in Business Administration or Office Management",
-        experience: "2–5 years providing administrative, correspondence, and event support in an NGO",
-        requirements: [
-          "Proficiency in MS Office Suite, record management, and meeting coordination",
-          "Commitment to disability inclusion and safeguarding standards",
-          "Full-time on-site role in Nairobi"
-        ],
-        applyUrl: "https://www.cbm.org/careers",
-        applyEmail: "recruit.nairobi@cbm.org",
-        applyProcedure: "1. Submit your CV and motivation letter quoting 'Administrative Assistant' in the subject line to recruit.nairobi@cbm.org.",
-        benefits: "Medical cover, statutory benefits, inclusive workplace environment.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 20,
-        title: "Tupande Zone Field Supervisors (Agriculture)",
-        location: "Ntimaru & Oldanyati / Western & Rift (One Acre Fund - NGO)",
-        salary: "KES 42,000 - 58,000/mo",
-        deadline: "28 December 2026",
-        education: "Diploma or Degree in Agriculture, Agribusiness, or Community Development",
-        experience: "2+ years managing field officer teams and smallholder farmer input distribution",
-        requirements: [
-          "Strong leadership to coach 10–15 field officers and track loan repayment",
-          "Willingness to ride a motorbike and live within the assigned rural zone",
-          "Fluency in English, Swahili, and local dialect"
-        ],
-        applyUrl: "https://oneacrefund.org/work-with-us/job-openings",
-        applyEmail: "",
-        applyProcedure: "1. Visit One Acre Fund Job Openings page. 2. Filter Country: 'Kenya'. 3. Complete the online application and short numeracy/field assessment.",
-        benefits: "Motorbike and fuel provided, health insurance, performance bonuses.",
-        category: "General Work / Factory",
-        active: true
-      },
-      {
-        id: 21,
-        title: "Monitoring, Evaluation & Learning (MEL) Lead - AI Health",
-        location: "Nairobi (African Population & Health Research Center - APHRC)",
-        salary: "Competitive Research Scale",
-        deadline: "14 December 2026",
-        education: "Master's Degree in Public Health, Biostatistics, Epidemiology, or M&E",
-        experience: "4+ years leading MEL frameworks in public health or digital AI health projects",
-        requirements: [
-          "Strong quantitative and qualitative research design skills (R, Stata, or Python)",
-          "Experience coordinating multi-country research deliverables",
-          "Published peer-reviewed research is an added advantage"
-        ],
-        applyUrl: "https://aphrc.org/vacancies",
-        applyEmail: "jobs@aphrc.org",
-        applyProcedure: "1. Email your cover letter and CV with 3 referees to jobs@aphrc.org quoting 'MEL Lead - AI Health' in the subject line.",
-        benefits: "Comprehensive medical scheme, pension, research conference travel.",
-        category: "Nanny / Caregiver / Nursing",
-        active: true
-      },
-      {
-        id: 22,
-        title: "Human Resource & Legal Interns (Paid Graduate Program)",
-        location: "Nairobi (Kituo Cha Sheria - NGO)",
-        salary: "NGO Graduate Internship Stipend",
-        deadline: "16 December 2026",
-        education: "Degree in HRM / Communications or LLB Law Degree (for Pupilage/Holding Over)",
-        experience: "Fresh graduates seeking practical legal aid or HR administration experience",
-        requirements: [
-          "Passion for social justice, legal aid, and human rights advocacy",
-          "Strong drafting, research, and record-keeping skills",
-          "Available immediately in Nairobi"
-        ],
-        applyUrl: "https://kituochasheria.or.ke",
-        applyEmail: "hr@kituochasheria.or.ke",
-        applyProcedure: "1. Send your CV, cover letter, and copies of academic transcripts to hr@kituochasheria.or.ke.",
-        benefits: "Monthly stipend, mentorship from senior advocates and HR practitioners.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 23,
-        title: "Senior Manager, Early Childhood Development & Education",
-        location: "Nairobi (BRAC International - NGO)",
-        salary: "Competitive INGO Scale",
-        deadline: "18 December 2026",
-        education: "Bachelor's or Master's Degree in Education, Early Childhood Development, or Social Work",
-        experience: "5+ years managing large-scale community education and ECD programs",
-        requirements: [
-          "Proven track record in curriculum adaptation and donor grant management",
-          "Strong partnership skills with Ministry of Education officials",
-          "Willingness to travel across project counties"
-        ],
-        applyUrl: "https://careers.bracinternational.org",
-        applyEmail: "",
-        applyProcedure: "1. Visit BRAC International careers portal. 2. Select Kenya openings and upload your CV and cover letter.",
-        benefits: "Comprehensive medical insurance, pension, leadership development.",
-        category: "Nanny / Caregiver / Nursing",
-        active: true
-      },
-      {
-        id: 24,
-        title: "Judicial Liaison Officer (Legal & Regulatory)",
-        location: "Nairobi (Safaricom PLC)",
-        salary: "Corporate Executive Scale",
-        deadline: "15 December 2026",
-        education: "Bachelor of Laws (LLB) + Postgraduate Diploma from Kenya School of Law",
-        experience: "2+ years handling court orders, law enforcement compliance, and legal notices",
-        requirements: [
-          "Admitted as an Advocate of the High Court of Kenya with active practicing certificate",
-          "High integrity, confidentiality, and rapid turnaround on judicial requests",
-          "Strong stakeholder management with judiciary and security agencies"
-        ],
-        applyUrl: "https://www.safaricom.co.ke/careers",
-        applyEmail: "",
-        applyProcedure: "1. Log in to Safaricom Careers portal (Oracle Cloud). 2. Search 'Judicial Liaison Officer' and submit your profile.",
-        benefits: "Comprehensive medical scheme, staff airtime/data, performance bonus, pension.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 25,
-        title: "Head of Employee Relations & Head of Fleet Development",
-        location: "Nairobi (Kenya Airways PLC)",
-        salary: "Airline Executive Scale",
-        deadline: "18 December 2026",
-        education: "Degree in HR Management (with IHRM) or Aviation/Engineering Management",
-        experience: "6+ years leading unionized industrial relations or commercial aircraft fleet planning",
-        requirements: [
-          "Employee Relations: Mastery of Kenyan Labour Laws, CBA negotiations, and IHRM membership",
-          "Fleet Development: Experience in aircraft leasing, route economics, and fleet optimization",
-          "Uncompromising integrity and aviation security clearance"
-        ],
-        applyUrl: "https://www.kenya-airways.com/en/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit the Kenya Airways official recruitment portal. 2. Create a candidate profile and upload your CV and certificates.",
-        benefits: "Concessional global flight tickets, comprehensive medical cover, executive pension.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 26,
-        title: "Sim Instructor, Captain & Route Development Analyst",
-        location: "Nairobi JKIA (Jambojet)",
-        salary: "Airline Industry Scale",
-        deadline: "12 December 2026",
-        education: "ATPL License (for Pilots) or Degree in Economics/Aviation Analytics (for Analyst)",
-        experience: "Type-rated Dash 8-Q400 hours (for Captains/Instructors) or 2+ yrs airline route analytics",
-        requirements: [
-          "Pilots: Valid KCAA ATPL, Class 1 Medical, and simulator instruction endorsement",
-          "Route Analyst: Strong financial modeling and airline network demand forecasting",
-          "Clean safety and regulatory record"
-        ],
-        applyUrl: "https://www.jambojet.com/careers",
-        applyEmail: "",
-        applyProcedure: "1. Open Jambojet Careers page. 2. Select the vacancy and submit your aviation credentials/CV online.",
-        benefits: "Flight benefits, comprehensive health insurance, loss-of-license cover (pilots).",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 27,
-        title: "Business Development Officer, Dentist & Pharmaceutical Technologist",
-        location: "Voi (Taita Taveta) & Nairobi (Equity Afia)",
-        salary: "Competitive Healthcare Corporate Scale",
-        deadline: "16 December 2026",
-        education: "BDS Dental Surgery, Diploma in Pharmacy, or Degree in Business/Marketing",
-        experience: "2+ years clinical practice or healthcare facility business development",
-        requirements: [
-          "Clinicians must hold valid KMPDC or Pharmacy & Poisons Board practicing licenses",
-          "Business Development Officer based in Voi to drive corporate and insurance clinic partnerships",
-          "Patient-centered care and high ethical standards"
-        ],
-        applyUrl: "https://equitygroupholdings.com/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit Equity Group Holdings Careers portal. 2. Filter by 'Equity Afia' and apply online.",
-        benefits: "Comprehensive medical cover, staff pension, continuous medical education support.",
-        category: "Nanny / Caregiver / Nursing",
-        active: true
-      },
-      {
-        id: 28,
-        title: "Technical Training Officer & Employee Relations Officer",
-        location: "Nairobi (Automobile Association of Kenya - AA Kenya)",
-        salary: "KES 65,000 - 95,000/mo",
-        deadline: "15 December 2026",
-        education: "Diploma/Degree in Automotive Engineering or Human Resource Management",
-        experience: "3+ years in defensive driving/automotive instruction or HR industrial relations",
-        requirements: [
-          "Technical Officer: NTSA certified driving instructor with deep mechanical diagnostics",
-          "HR Officer: Active IHRM member with experience in disciplinary & welfare management",
-          "Valid Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.aakenya.co.ke/careers",
-        applyEmail: "jobs@aakenya.co.ke",
-        applyProcedure: "1. Send your CV and cover letter to jobs@aakenya.co.ke stating the position title in the subject line.",
-        benefits: "AA membership privileges, medical insurance, pension scheme.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 29,
-        title: "Finance Junior Officer & Logistics Supervisor",
-        location: "Nairobi (Kilimall Kenya)",
-        salary: "KES 45,000 - 65,000/mo",
-        deadline: "16 December 2026",
-        education: "Diploma or Degree in Accounting, Logistics, or Supply Chain",
-        experience: "2+ years processing merchant/vendor payments or managing e-commerce dispatch",
-        requirements: [
-          "Experience with merchant payment reconciliations or warehouse management systems (WMS)",
-          "Strong Excel reporting and team supervision skills",
-          "Clean police Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.kilimall.co.ke",
-        applyEmail: "hr@kilimall.com",
-        applyProcedure: "1. Email your CV and expected salary to hr@kilimall.com with the role title as subject.",
-        benefits: "Performance bonuses, medical cover, e-commerce career growth.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 30,
-        title: "Alarm Response, Logistics & Field Security Officers",
-        location: "Nairobi & Mombasa (BM Security)",
-        salary: "KES 32,000 - 48,000/mo",
-        deadline: "19 December 2026",
-        education: "KCSE Certificate (Mean Grade D+ and above)",
-        experience: "2+ years in rapid alarm response, patrol supervision, or commercial security",
-        requirements: [
-          "Valid Class BCE/A driving license (for Alarm Response drivers)",
-          "Clean Certificate of Good Conduct from DCI (issued within 6 months)",
-          "Physically fit with strong incident reporting discipline"
-        ],
-        applyUrl: "https://www.bmsecurity.com/careers",
-        applyEmail: "recruitment@bmsecurity.com",
-        applyProcedure: "1. Send your CV, National ID copy, Driving License (if driver), and Good Conduct to recruitment@bmsecurity.com or visit BM Security HQ.",
-        benefits: "Full uniform, medical cover, night shift allowances, statutory NSSF/SHIF.",
-        category: "Security Guard / Watchman",
-        active: true
-      },
-      {
-        id: 31,
-        title: "Talent Acquisition Lead (Healthcare Recruitment)",
-        location: "Nairobi (Penda Health)",
-        salary: "KES 90,000 - 130,000/mo",
-        deadline: "17 December 2026",
-        education: "Bachelor's Degree in Human Resource Management or Business",
-        experience: "3+ years high-volume clinical and corporate recruitment",
-        requirements: [
-          "Active member of IHRM in good standing",
-          "Proven track record hiring clinical officers, nurses, and branch managers",
-          "Data-driven recruitment funnel tracking"
-        ],
-        applyUrl: "https://www.pendahealth.com/careers",
-        applyEmail: "",
-        applyProcedure: "1. Open Penda Health Careers page. 2. Select 'Talent Acquisition Lead' and submit your application online.",
-        benefits: "Comprehensive medical care at Penda clinics, pension, performance bonus.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 32,
-        title: "Brand & Hospitality Interns (Paid 2026/2027 Cohort)",
-        location: "Nairobi, Mombasa & Kisumu (Java House Africa)",
-        salary: "Paid Internship Stipend + Duty Meals",
-        deadline: "18 December 2026",
-        education: "Diploma or Degree in Marketing, Hospitality, or Business",
-        experience: "Fresh graduates with high energy and customer obsession",
-        requirements: [
-          "Passion for food & beverage brand activation and guest experience",
-          "Valid Food Handlers medical certificate (or willingness to obtain)",
-          "Flexible to work branch rotational hours"
-        ],
-        applyUrl: "https://javahouseafrica.com/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit Java House Africa Careers page. 2. Select your preferred city (Nairobi/Mombasa/Kisumu) and apply online.",
-        benefits: "Daily duty meals, structured management trainee pathway, stipend.",
-        category: "Hospitality / Waiter / Barista / Chef",
-        active: true
-      },
-      {
-        id: 33,
-        title: "Trade Marketing Manager (Solar Energy)",
-        location: "Nairobi (Sun King - Greenlight Planet)",
-        salary: "Competitive Corporate Scale",
-        deadline: "15 December 2026",
-        education: "Bachelor's Degree in Marketing, Business, or Commerce",
-        experience: "4+ years leading below-the-line trade activations and retail merchandising across Kenya",
-        requirements: [
-          "Experience driving rural & peri-urban agent activations in FMCG or solar",
-          "Strong analytical skills to measure campaign ROI",
-          "Willingness to travel upcountry"
-        ],
-        applyUrl: "https://sunking.com/careers",
-        applyEmail: "",
-        applyProcedure: "1. Go to Sun King Global Careers page. 2. Filter Country: 'Kenya' and apply directly with your CV.",
-        benefits: "Medical cover, pension, performance incentives, travel allowances.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 34,
-        title: "Regional Operations Manager & Zonal Monitoring Officers",
-        location: "Nairobi (Oya Microcredit)",
-        salary: "KES 55,000 - 120,000/mo",
-        deadline: "18 December 2026",
-        education: "Bachelor's Degree in Finance, Economics, Accounting, or Business",
-        experience: "1–3+ years in microfinance credit monitoring or regional branch operations",
-        requirements: [
-          "Strong portfolio-at-risk (PAR) tracking and field loan officer supervision",
-          "High analytical proficiency in Excel and core banking systems",
-          "Clean CRB and DCI Certificate of Good Conduct"
-        ],
-        applyUrl: "",
-        applyEmail: "careers@oyamicrocredit.com",
-        applyProcedure: "1. Send your CV and cover letter stating your current/expected salary to careers@oyamicrocredit.com.",
-        benefits: "Performance bonuses, airtime & field transport allowance, medical insurance.",
-        category: "Accounting / Finance / Audit",
-        active: true
-      },
-      {
-        id: 35,
-        title: "Business Applications Developer",
-        location: "Nakuru County (Valley Hospital)",
-        salary: "KES 70,000 - 100,000/mo",
-        deadline: "14 December 2026",
-        education: "BSc in Computer Science, Software Engineering, or Information Technology",
-        experience: "2+ years developing and integrating Hospital Management Information Systems (HMIS)",
-        requirements: [
-          "Proficiency in SQL databases, API integrations (SHA/insurance claims), and web apps",
-          "Ability to train doctors, nurses, and billing clerks on hospital software",
-          "Based full-time in Nakuru"
-        ],
-        applyUrl: "",
-        applyEmail: "hr@valleyhospital.co.ke",
-        applyProcedure: "1. Email your CV and portfolio of integrated software projects to hr@valleyhospital.co.ke.",
-        benefits: "Hospital medical cover, pension, professional IT certifications.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 36,
-        title: "Front Office Supervisor",
-        location: "Nanyuki / Nyeri (Naro Moru River Lodge)",
-        salary: "KES 40,000 - 55,000/mo",
-        deadline: "15 December 2026",
-        education: "Diploma or Degree in Hotel & Hospitality Management",
-        experience: "3+ years supervising front desk, reservations, and guest relations in a safari lodge",
-        requirements: [
-          "Proficiency in hotel PMS reservation software and OTA channel managers",
-          "Warm hospitality leadership and guest complaint resolution skills",
-          "Valid Certificate of Good Conduct"
-        ],
-        applyUrl: "",
-        applyEmail: "hr@naromoruriverlodge.com",
-        applyProcedure: "1. Send your CV and hospitality references to hr@naromoruriverlodge.com.",
-        benefits: "Staff accommodation on-site, duty meals, service charge share.",
-        category: "Hospitality / Waiter / Barista / Chef",
-        active: true
-      },
-      {
-        id: 37,
-        title: "Senior Property Advisor (Real Estate Sales)",
-        location: "Nairobi (Corporate Staffing Client)",
-        salary: "KES 80,000/mo + Sales Commissions",
-        deadline: "19 December 2026",
-        education: "Bachelor's Degree in Marketing, Real Estate, Business, or Commerce",
-        experience: "3+ years closing high-value residential or commercial property sales/leases",
-        requirements: [
-          "Proven network of property investors and corporate tenants in Nairobi",
-          "Strong negotiation, valuation advisory, and client relationship skills",
-          "Valid driving license is an added advantage"
-        ],
-        applyUrl: "https://www.corporatestaffing.co.ke/jobs",
-        applyEmail: "",
-        applyProcedure: "1. Visit Corporate Staffing Services job board. 2. Search 'Senior Property Advisor' and submit your CV.",
-        benefits: "Attractive base salary of KES 80K plus lucrative closing commissions.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 38,
-        title: "Automotive Technicians & Wheel Mechanics (6 Posts)",
-        location: "Nairobi & Mombasa (AutoXpress Kenya)",
-        salary: "KES 40,000 - 55,000/mo",
-        deadline: "16 December 2026",
-        education: "Certificate or Diploma in Automotive Engineering (NITA Grade I/II)",
-        experience: "2+ years servicing passenger & 4x4 suspension, brakes, and 3D wheel alignment",
-        requirements: [
-          "Valid Kenyan Driving License with clean accident-free record",
-          "Strong technical diagnostic and customer explanation etiquette",
-          "Valid Certificate of Good Conduct from DCI"
-        ],
-        applyUrl: "https://www.auto-xpress.co.ke/careers",
-        applyEmail: "careers@auto-xpress.co.ke",
-        applyProcedure: "1. Email your CV and NITA trade test certificates to careers@auto-xpress.co.ke indicating preferred city (Nairobi or Mombasa).",
-        benefits: "Medical insurance, tool allowances, technical training, annual leave bonus.",
-        category: "Construction / Electrical / Plumbing",
-        active: true
-      },
-      {
-        id: 39,
-        title: "Industrial Electrical Technicians & Overhead Crane Operators",
-        location: "Kajiado / Nairobi (Twyford Tile)",
-        salary: "KES 45,000 - 65,000/mo",
-        deadline: "15 December 2026",
-        education: "Certificate/Diploma in Electrical Engineering or Certified Crane Operator License",
-        experience: "2+ years in manufacturing factory line maintenance or heavy crane operations",
-        requirements: [
-          "Electrical: Troubleshooting 3-phase industrial motors, sensors, and PLCs",
-          "Crane: Valid operator permit compliant with Kenyan safety regulations",
-          "Willingness to work 8-hour day/night shift rotations",
-          "Valid police Certificate of Good Conduct"
-        ],
-        applyUrl: "https://www.linkedin.com/company/twyford-ceramics/jobs",
-        applyEmail: "hr.kenya@twyfordtile.com",
-        applyProcedure: "1. Send your CV and technical licenses (EPRA or Crane Permit) to hr.kenya@twyfordtile.com.",
-        benefits: "Safety gear provided, production bonuses, medical insurance, overtime pay.",
-        category: "Machine Operator / Manufacturing",
-        active: true
-      },
-      {
-        id: 40,
-        title: "Field Sales & Customer Onboarding Agents (10 Posts)",
-        location: "Nairobi, Mombasa & Nakuru (Rentalle PropTech)",
-        salary: "Commission + Performance Incentives (KES 35,000 - 65,000 potential)",
-        deadline: "20 December 2026",
-        education: "Certificate, Diploma or Degree in Sales, Marketing, ICT, or Business",
-        experience: "Entry level / Field sales, real estate, or digital app onboarding experience",
-        requirements: [
-          "Identify and onboard landlords and property managers to Rentalle platform",
-          "Demonstrate mobile software and register rental units",
-          "Self-motivated, confident communicator able to work independently"
-        ],
-        applyUrl: "https://www.rentalle.dev",
-        applyEmail: "adminrentalle@gmail.com",
-        applyProcedure: "1. Send your CV and a brief cover letter directly to adminrentalle@gmail.com indicating your preferred town.",
-        benefits: "Uncapped performance commissions, proptech sales training, growth to Territory Lead.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 41,
-        title: "Customer Service Centre Agents (Hybrid Remote)",
-        location: "Nairobi (Ideon Limited - Hybrid)",
-        salary: "KES 35,000 - 48,000/mo",
-        deadline: "14 December 2026",
-        education: "KCSE Certificate / College Diploma",
-        experience: "1+ year call center, tele-sales, or customer support experience",
-        requirements: [
-          "Articulate English and Swahili phone etiquette",
-          "Fast typing and CRM ticket logging skills",
-          "Reliable home internet connection for hybrid work days"
-        ],
-        applyUrl: "",
-        applyEmail: "recruitment@ideon.co.ke",
-        applyProcedure: "1. Email your CV to recruitment@ideon.co.ke with 'Customer Service Agent' as the subject.",
-        benefits: "Hybrid work flexibility, monthly airtime/data stipend, performance bonuses.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 42,
-        title: "Mobile Agronomy Content Coordinator (100% Remote)",
-        location: "Kenya (Precision Development - PxD Remote)",
-        salary: "KES 70,000 - 95,000/mo",
-        deadline: "17 December 2026",
-        education: "Bachelor's Degree in Agriculture, Communications, or Development Studies",
-        experience: "2+ years developing digital/SMS agricultural advisories for smallholder farmers",
-        requirements: [
-          "Fluent in English and Swahili with ability to simplify technical agronomy",
-          "Strong self-management for 100% remote work from home",
-          "Experience conducting user testing with rural farmers"
-        ],
-        applyUrl: "https://precisiondev.org/careers",
-        applyEmail: "",
-        applyProcedure: "1. Visit Precision Development Careers page. 2. Select Kenya remote roles and submit your CV.",
-        benefits: "100% remote flexibility, home internet stipend, company laptop, medical cover.",
-        category: "Administration / Reception / Cashier",
-        active: true
-      },
-      {
-        id: 43,
-        title: "Heavy Commercial Articulated Truck Drivers (8 Posts)",
-        location: "Mombasa County (Port & Northern Corridor)",
-        salary: "KES 45,000 - 62,000/mo",
-        deadline: "18 December 2026",
-        education: "KCSE Certificate",
-        experience: "4+ years driving articulated semi-trailers (Mombasa–Malaba/Kampala route)",
-        requirements: [
-          "Valid NTSA Driving License (Class BCE / Articulated Endorsement)",
-          "Valid PSV badge and clean Certificate of Good Conduct from DCI",
-          "Experience with port container gate-passes and transit cargo security",
-          "Clean accident-free driving record"
-        ],
-        applyUrl: "",
-        applyEmail: "fleet.hr@coastallogistics.co.ke",
-        applyProcedure: "1. Send your CV, NTSA License copy, PSV badge, and Good Conduct to fleet.hr@coastallogistics.co.ke.",
-        benefits: "Trip per diems, transit meal allowances, NHIF/SHIF & NSSF cover.",
-        category: "Driver / Logistics / Forklift",
-        active: true
-      },
-      {
-        id: 44,
-        title: "Fresh Produce Packhouse & Sorting Supervisors",
-        location: "Thika, Kiambu County",
-        salary: "KES 38,000 - 52,000/mo",
-        deadline: "16 December 2026",
-        education: "Certificate or Diploma in Food Science, Horticulture, or Production",
-        experience: "2+ years supervising export avocado/mango packhouses or cold rooms",
-        requirements: [
-          "Knowledge of KEPHIS export standards and Global GAP hygiene protocols",
-          "Experience supervising 30+ packhouse sorting and grading casual staff",
-          "Valid Food Handlers medical certificate",
-          "Strong inventory and dispatch manifest accuracy"
-        ],
-        applyUrl: "",
-        applyEmail: "hr@bollardconsulting.co.ke",
-        applyProcedure: "1. Email your CV and Food Science/Horticulture certificates to hr@bollardconsulting.co.ke.",
-        benefits: "Performance incentives, overtime pay, statutory medical cover.",
-        category: "General Work / Factory",
         active: true
       },
       {
@@ -2667,37 +1275,15 @@
         education: "KCSE Certificate / Hospitality Certificate",
         experience: "1+ year restaurant, barista, or hotel F&B customer service",
         requirements: [
-          "Valid Kenyan Passport (minimum 18 months validity remaining)",
-          "Fluent spoken English etiquette with neat personal grooming",
-          "GAMCA medical fitness clearance (food industry standard)",
-          "Clean Certificate of Good Conduct from DCI"
+          "Valid Kenyan Passport (minimum 18 months validity)",
+          "Fluent spoken English etiquette",
+          "GAMCA medical fitness clearance & DCI Good Conduct"
         ],
         applyUrl: "https://www.rotanacareers.com",
         applyEmail: "",
-        applyProcedure: "1. Ensure your ATS CV includes a full-length professional photo and passport number. 2. Apply directly on Rotana Careers (filter: Dubai) OR forward your verified CV via our WhatsApp Desk for agency batch submission.",
-        benefits: "2-year UAE employment visa, flight ticket, shared hotel accommodation, transport & duty meals.",
+        applyProcedure: "1. Apply directly on Rotana Careers (filter: Dubai) OR forward your verified CV via our WhatsApp Desk.",
+        benefits: "2-year UAE employment visa, flight ticket, shared hotel accommodation & duty meals.",
         category: "Hospitality / Waiter / Barista / Chef",
-        active: true
-      },
-      {
-        id: 46,
-        title: "Registered Nurses & Clinical Care Specialists (12 Posts)",
-        location: "Al Ain & Abu Dhabi, UAE (Mediclinic - Abroad)",
-        salary: "KES 220,000 - 310,000/mo (AED 6,500 - 9,000)",
-        deadline: "18 December 2026",
-        education: "BSc Nursing or KRCHN Diploma + Valid NCK Practicing License",
-        experience: "Minimum 2 years acute hospital bedside nursing experience",
-        requirements: [
-          "Valid Kenyan International Passport",
-          "DOH / HAAD exam eligibility or DataFlow verification readiness",
-          "Valid BLS / ACLS certifications",
-          "Clean police clearance and medical fitness"
-        ],
-        applyUrl: "https://careers.mediclinic.ae",
-        applyEmail: "",
-        applyProcedure: "1. Open Mediclinic Middle East Careers portal. 2. Search 'Registered Nurse' and upload your NCK license, BLS certificate, and CV.",
-        benefits: "Tax-free salary, UAE residency visa, flight tickets, housing allowance, medical insurance.",
-        category: "Nanny / Caregiver / Nursing",
         active: true
       },
       {
@@ -2710,14 +1296,13 @@
         experience: "1+ year private security, NYS paramilitary, or crowd control background",
         requirements: [
           "Valid Kenyan Passport ready for visa stamping",
-          "Height: 5'9\"+ (Men), 5'5\"+ (Women); physically fit with no visible tattoos",
-          "Clean DCI Certificate of Good Conduct (issued within last 6 months)",
-          "Medically certified fit via GAMCA approved clinic"
+          "Height: 5'9\"+ (Men), 5'5\"+ (Women); physically fit",
+          "Clean DCI Certificate of Good Conduct & GAMCA medical"
         ],
         applyUrl: "https://www.g4s.com/en-qa/careers",
         applyEmail: "",
-        applyProcedure: "1. Prepare your passport bio-page, full-length photo, and DCI Good Conduct. 2. Apply via G4S Qatar careers OR submit to our NEA-vetted partner desk on WhatsApp for interview scheduling.",
-        benefits: "Free Qatar employment visa, return air tickets, air-conditioned housing, uniform & medical cover.",
+        applyProcedure: "1. Apply via G4S Qatar careers OR submit to our NEA-vetted partner desk on WhatsApp.",
+        benefits: "Free Qatar employment visa, return air tickets, housing, uniform & medical cover.",
         category: "Security Guard / Watchman",
         active: true
       },
@@ -2732,13 +1317,12 @@
         requirements: [
           "Valid Kenyan Passport",
           "GAMCA Medical Fitness Clearance",
-          "Practical trade test competence in heavy machinery or MEP trades",
-          "Adaptability to desert project site conditions"
+          "Practical trade test competence in heavy machinery or MEP trades"
         ],
         applyUrl: "https://careers.neom.com",
         applyEmail: "",
-        applyProcedure: "1. Submit your trade certificates, NTSA plant license, and passport copy on the portal or through our vetted Gulf technical trade-test desk.",
-        benefits: "Free Saudi work visa, flight tickets, camp accommodation, 3 daily meals provided, overtime pay.",
+        applyProcedure: "1. Submit your trade certificates, NTSA plant license, and passport copy on the portal.",
+        benefits: "Free Saudi work visa, flight tickets, camp accommodation, 3 daily meals & overtime pay.",
         category: "Machine Operator / Manufacturing",
         active: true
       },
@@ -2753,13 +1337,12 @@
         requirements: [
           "Valid Kenyan International Passport (2+ years validity)",
           "UKVI English language proficiency (IELTS B1 level)",
-          "IOM Tuberculosis (TB) clearance and clean international police record",
           "Employer offers UK Skilled Worker Visa sponsorship on eligibility"
         ],
         applyUrl: "https://www.dandara.com/careers",
         applyEmail: "",
-        applyProcedure: "1. Visit Dandara Construction Careers page. 2. Select 'Skilled Trades - Visa Sponsorship Eligible' and upload your TVET/NITA trade credentials.",
-        benefits: "UK Visa sponsorship pathway, pension scheme, paid annual leave, UK statutory protections.",
+        applyProcedure: "1. Visit Dandara Construction Careers page. 2. Select 'Skilled Trades - Visa Sponsorship Eligible'.",
+        benefits: "UK Visa sponsorship pathway, pension scheme, paid annual leave.",
         category: "Construction / Electrical / Plumbing",
         active: true
       },
@@ -2774,13 +1357,12 @@
         requirements: [
           "Valid Kenyan International Passport",
           "Recognized Caregiving credentials or Nursing Council registration",
-          "IELTS General Training test (minimum CLB 5 score)",
-          "Clean police certificate and panel physician medical examination"
+          "IELTS General Training test (minimum CLB 5 score)"
         ],
         applyUrl: "https://www.jobbank.gc.ca",
         applyEmail: "",
-        applyProcedure: "1. Visit official Government of Canada Job Bank (jobbank.gc.ca). 2. Filter 'Temporary Foreign Workers - Home Child Care Provider / Support Worker' and apply directly to LMIA-approved employers.",
-        benefits: "Legal Canadian work permit sponsorship pathway, provincial healthcare coverage, paid vacation.",
+        applyProcedure: "1. Visit official Government of Canada Job Bank (jobbank.gc.ca). 2. Filter 'Home Child Care Provider / Support Worker'.",
+        benefits: "Legal Canadian work permit sponsorship pathway, provincial healthcare coverage.",
         category: "Nanny / Caregiver / Nursing",
         active: true
       }
@@ -2865,7 +1447,7 @@
           <div class="col-span-full py-12 text-center bg-white rounded-2xl border border-slate-200">
             <i class="fas fa-search text-3xl text-slate-300 mb-2"></i>
             <p class="text-sm font-bold text-slate-700">No active vacancies matched "${activeFilterTerm}"</p>
-            <p class="text-xs text-slate-500 mt-1">Try searching for "Driver", "Forklift", "Operator", "Accountant", "Nanny", "Remote", or "Abroad".</p>
+            <p class="text-xs text-slate-500 mt-1">Try searching for "House", "Plumbing", "Driver", "Forklift", "Operator", "Accountant", "Remote", or "Abroad".</p>
             <button onclick="setFilterLocation('all')" class="mt-3 text-xs text-emerald-700 font-bold underline">Show all ${activeJobs.length} active jobs</button>
           </div>
         `;
@@ -3039,11 +1621,6 @@
       renderJobs();
       renderVerifiedWorkers();
     });
-    checkSecretAdminTrigger();
-    updateMemberUIState();
-    updateEmployerUIState();
-    renderJobs();
-    renderVerifiedWorkers();
 
     let currentPayable = 199;
 
@@ -3109,7 +1686,7 @@
 
           alert(
             "✅ M-PESA PAYMENT CONFIRMED (Ref: " + mpesaRef + ")!\n\n" +
-            "Your 6-Month Member Pass is now ACTIVE and all 100 direct employer links are unlocked.\n" +
+            "Your 6-Month Member Pass is now ACTIVE and all direct employer links are unlocked.\n" +
             "Save your private passcode for future logins: KENYA26VIP"
           );
 
