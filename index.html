@@ -23,7 +23,7 @@
         <span class="inline-flex items-center justify-center w-5 h-5 bg-blue-600 rounded-full text-white text-[11px]">
           <i class="fab fa-facebook-f"></i>
         </span>
-        <span>Official Community: <strong>16,000+ Followers</strong> • 110+ Verified Local, Remote & Overseas Jobs</span>
+        <span>Official Community: <strong>16,000+ Followers</strong> • Verified Local, Remote & Overseas Jobs</span>
       </div>
       <div class="flex items-center gap-3 text-xs">
         <span class="hidden sm:inline text-slate-300">
@@ -69,11 +69,11 @@
   <section class="bg-gradient-to-b from-slate-900 via-emerald-950 to-slate-900 text-white py-14 px-4">
     <div class="max-w-4xl mx-auto text-center space-y-6">
       <div class="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-400/30 px-3.5 py-1.5 rounded-full text-xs font-semibold text-emerald-300">
-        <i class="fas fa-check-double"></i> 110+ Verified Active Opportunities • Instant M-Pesa Auto-Unlock
+        <i class="fas fa-check-double"></i> Verified Active Opportunities • Instant M-Pesa Auto-Unlock
       </div>
       <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">Verified Jobs in Kenya, Remote & Overseas</h1>
       <p class="text-slate-300 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-        Browse drivers, forklift & machine operators, skilled trades (plumbing, welding, electrical, painting), accountants, house managers & nannies, NGOs, parastatals, remote AI work, and Gulf/overseas contracts.
+        Browse van sales, drivers, forklift & machine operators, skilled trades (plumbing, welding, electrical, painting), accountants, house managers & nannies, remote AI work, and Gulf/overseas contracts.
       </p>
 
       <!-- Hero Call-to-Action Buttons -->
@@ -92,7 +92,7 @@
       <div class="bg-white p-2 rounded-2xl shadow-2xl max-w-2xl mx-auto flex flex-col sm:flex-row gap-2 text-slate-800">
         <div class="flex-1 flex items-center px-3 gap-2">
           <i class="fas fa-search text-slate-400"></i>
-          <input type="text" id="jobSearchInput" oninput="filterJobsLive()" placeholder="Search role, skill, or town (e.g. House Manager, Plumber, Welder, Forklift, Driver, Dubai)..." class="w-full text-xs sm:text-sm outline-none py-2 bg-transparent">
+          <input type="text" id="jobSearchInput" oninput="filterJobsLive()" placeholder="Search role, skill, or town (e.g. Van Sales, House Manager, Plumber, Forklift, Driver, Dubai)..." class="w-full text-xs sm:text-sm outline-none py-2 bg-transparent">
         </div>
         <button onclick="document.getElementById('vacancies').scrollIntoView({behavior:'smooth'})" class="bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm px-6 py-2.5 rounded-xl transition flex items-center justify-center gap-2">
           Search Active Jobs
@@ -102,14 +102,13 @@
       <!-- Quick Filter Pills -->
       <div class="flex flex-wrap justify-center gap-1.5 pt-1 text-xs">
         <button onclick="setFilterLocation('all')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">All Jobs</button>
+        <button onclick="setFilterLocation('Van Sales')" class="bg-teal-900/60 border border-teal-500/40 px-3 py-1 rounded-full text-teal-200 font-medium text-[11px] transition">Van Sales</button>
         <button onclick="setFilterLocation('Driver')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Drivers & Forklift</button>
         <button onclick="setFilterLocation('Plumbing')" class="bg-amber-900/60 border border-amber-500/40 px-3 py-1 rounded-full text-amber-300 font-medium text-[11px] transition">Skilled Trades</button>
         <button onclick="setFilterLocation('House')" class="bg-rose-900/60 border border-rose-500/40 px-3 py-1 rounded-full text-rose-200 font-medium text-[11px] transition">House Managers</button>
         <button onclick="setFilterLocation('Operator')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Machine Operators</button>
         <button onclick="setFilterLocation('Accountant')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Accountants</button>
         <button onclick="setFilterLocation('Remote')" class="bg-indigo-900/60 border border-indigo-500/40 px-3 py-1 rounded-full text-indigo-300 font-medium text-[11px] transition">Remote / WFH</button>
-        <button onclick="setFilterLocation('Government')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">Gov / Parastatal</button>
-        <button onclick="setFilterLocation('NGO')" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-medium text-[11px] transition">NGOs / UN</button>
         <button onclick="setFilterLocation('Abroad')" class="bg-emerald-900/60 border border-emerald-500/40 px-3 py-1 rounded-full text-emerald-300 font-medium text-[11px] transition">Gulf & Overseas</button>
       </div>
     </div>
@@ -119,9 +118,9 @@
   <section class="py-6 bg-white border-b border-slate-200 px-4">
     <div class="max-w-6xl mx-auto">
       <div class="flex flex-wrap items-center justify-center gap-6 sm:gap-8 text-slate-600 font-bold text-xs">
+        <span class="flex items-center gap-1.5"><i class="fas fa-truck text-teal-700"></i> Mombasa Maize Millers / Frank Mgmt / Reeds Africa / CDL</span>
         <span class="flex items-center gap-1.5"><i class="fas fa-industry text-emerald-700"></i> BIDCORO / Twyford / Victory Farms / Impala Glass / Kenpoly</span>
         <span class="flex items-center gap-1.5"><i class="fas fa-tools text-amber-600"></i> Cazini / Platinum Logistics / Meru Poly / HouseHelp</span>
-        <span class="flex items-center gap-1.5"><i class="fas fa-laptop-house text-indigo-600"></i> Clickworker / Toloka / Outlier / TELUS</span>
         <span class="flex items-center gap-1.5"><i class="fas fa-globe text-blue-600"></i> UAE / Qatar / Saudi / UK / Canada</span>
       </div>
     </div>
@@ -162,7 +161,7 @@
           <select id="empFilterField" onchange="filterCandidateBank()" class="text-xs border border-slate-300 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-emerald-600 bg-white font-medium">
             <option value="all">All Trades & Skills</option>
             <option value="Security">Security Guard</option>
-            <option value="Driver">Driver / Logistics / Forklift</option>
+            <option value="Driver">Driver / Van Sales / Forklift</option>
             <option value="Healthcare">Healthcare / Nurse / House Manager</option>
             <option value="Hospitality">Hospitality / Chef</option>
             <option value="Construction">Plumbing / Welding / Machine Operator</option>
@@ -654,8 +653,8 @@
         initials: "DK",
         badgeColor: "bg-amber-100 text-amber-800",
         name: "David K.",
-        locationRole: "Nakuru • Commercial & Forklift Driver",
-        experience: "7 Years Transit, BCE Truck & Forklift",
+        locationRole: "Nakuru • Van Sales & Forklift Driver",
+        experience: "7 Years FMCG Route Sales, BCE Truck & Forklift",
         salary: "KES 45,000 – 60,000/mo",
         status: "Clean NTSA Record • PSV & Forklift Badge",
         phone: "+254 733 456 219",
@@ -763,9 +762,90 @@
     }
 
     /* =====================================================================
-       ALL ACTIVE VERIFIED OPPORTUNITIES (INCLUDING LATEST DEC 2026 BATCH)
+       ALL ACTIVE VERIFIED OPPORTUNITIES (INCLUDING DIRECT VAN SALES LINKS)
        ===================================================================== */
     const MY_JOBS = [
+      // --- ACTIVE VAN SALES JOBS (DIRECT APPLICATION LINKS) ---
+      {
+        id: 125,
+        title: "Van Sales Manager (VSM) - Alcoholic Beverages",
+        location: "Limuru, Kiambu (Reeds Africa Consult Client)",
+        salary: "KES 50,000 - 100,000/mo",
+        deadline: "19 December 2026",
+        education: "Diploma in Business Administration, Sales & Marketing, or related field",
+        experience: "3–4 years FMCG van sales experience",
+        requirements: [
+          "Valid Class BCE driving license with years of clean driving experience",
+          "Experience using sales CRM software and route management",
+          "Strong numerical and daily reconciliation skills"
+        ],
+        applyUrl: "https://reedsafricaconsult.com/jobs/615",
+        applyEmail: "",
+        applyProcedure: "1. Click 'Open Application Portal' to go straight to Reeds Africa Consult. 2. Submit your updated CV, Business/Sales Diploma, and Class BCE driving license before 19 December 2026.",
+        benefits: "Full-time on-site mid-level management role.",
+        category: "Driver / Logistics / Forklift",
+        active: true
+      },
+      {
+        id: 126,
+        title: "Van Sales Representative (3 Positions)",
+        location: "Nairobi (Frank Management Consult Ltd)",
+        salary: "Competitive FMCG Scale + Commissions",
+        deadline: "30 December 2026",
+        education: "Certificate or Diploma in Sales & Marketing / Business",
+        experience: "3+ years FMCG van sales and retail/wholesale route distribution",
+        requirements: [
+          "Valid Class BCE driving license",
+          "Drive daily van sales activities to hit assigned targets",
+          "Build and maintain strong relationships with retailers and wholesalers"
+        ],
+        applyUrl: "https://www.frank-mgt.com/index.php/job-application/van-sales-representative-3-positions/apply",
+        applyEmail: "",
+        applyProcedure: "1. Click 'Open Application Portal' to open the Frank Management online application form. 2. Enter your Full Name, Email Address, and Phone Number. 3. Upload your CV (PDF/DOC/DOCX, max 5MB) highlighting your BCE license and FMCG van sales experience.",
+        benefits: "Full-time sales role with growth potential.",
+        category: "Driver / Logistics / Forklift",
+        active: true
+      },
+      {
+        id: 127,
+        title: "Van Sales Representative - FMCG (Maize Flour & Food)",
+        location: "Nairobi (Mombasa Maize Millers Ltd)",
+        salary: "KES 15,000 - 30,000/mo",
+        deadline: "30 December 2026",
+        education: "Certificate or Diploma in a business-related field",
+        experience: "3+ years FMCG / food distribution sales experience",
+        requirements: [
+          "Valid driving license with a clean record",
+          "Route planning, territory management, and cash/M-Pesa payment collection skills",
+          "Strong negotiation and basic financial record-keeping skills"
+        ],
+        applyUrl: "https://www.brightermonday.co.ke/listings/van-sales-representative-fmcg-458524",
+        applyEmail: "",
+        applyProcedure: "1. Click 'Open Application Portal' to go to BrighterMonday Kenya. 2. Sign in or create a free BrighterMonday account and submit your CV highlighting your FMCG route sales experience and driving license.",
+        benefits: "Full-time FMCG route sales role.",
+        category: "Driver / Logistics / Forklift",
+        active: true
+      },
+      {
+        id: 128,
+        title: "Van Sales Representative - Bread Sales (20 Positions)",
+        location: "Kiambu County (Career Directions Limited - CDL)",
+        salary: "Competitive Route Sales Scale",
+        deadline: "31 December 2026",
+        education: "KCSE Certificate / Diploma in Sales & Marketing",
+        experience: "1–2+ years FMCG or bread route distribution",
+        requirements: [
+          "Ability to handle high-volume daily bread sales and deliveries",
+          "Valid driving license and clean DCI Certificate of Good Conduct",
+          "Based in or willing to work across Kiambu County"
+        ],
+        applyUrl: "https://www.careerjet.co.ke/van-sales-representative-jobs/Nairobi",
+        applyEmail: "",
+        applyProcedure: "1. Open Careerjet Kenya Van Sales listings above. 2. Apply to 'Van Sales Representative - Bread Sales' via Career Directions Limited.",
+        benefits: "Full-time employment in the bread manufacturing department.",
+        category: "Driver / Logistics / Forklift",
+        active: true
+      },
       // --- LATEST DECEMBER 2026 BATCH: SKILLED TRADES, FORKLIFT, DRIVING & HOUSE MANAGERS ---
       {
         id: 113,
@@ -1447,7 +1527,7 @@
           <div class="col-span-full py-12 text-center bg-white rounded-2xl border border-slate-200">
             <i class="fas fa-search text-3xl text-slate-300 mb-2"></i>
             <p class="text-sm font-bold text-slate-700">No active vacancies matched "${activeFilterTerm}"</p>
-            <p class="text-xs text-slate-500 mt-1">Try searching for "House", "Plumbing", "Driver", "Forklift", "Operator", "Accountant", "Remote", or "Abroad".</p>
+            <p class="text-xs text-slate-500 mt-1">Try searching for "Van Sales", "House", "Plumbing", "Driver", "Forklift", "Operator", "Accountant", "Remote", or "Abroad".</p>
             <button onclick="setFilterLocation('all')" class="mt-3 text-xs text-emerald-700 font-bold underline">Show all ${activeJobs.length} active jobs</button>
           </div>
         `;
